@@ -1,4 +1,4 @@
-# Agentic SEO Audit — buyfragpunkcheats.com
+# Agentic SEO Audit — cheatsdbd.org
 
 Generated: 2026-12-24
 

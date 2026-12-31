@@ -34,7 +34,7 @@ for (const pathname of paths) {
   const robots = attr(tag(html, /<meta\b[^>]*name="robots"[^>]*>/i), 'content');
   const canonical = attr(tag(html, /<link\b[^>]*rel="canonical"[^>]*>/i), 'href');
   const ogImage = attr(tag(html, /<meta\b[^>]*property="og:image"[^>]*>/i), 'content');
-  if (ogImage.startsWith('https://buyfragpunkcheats.com/')) {
+  if (ogImage.startsWith('https://cheatsdbd.org/')) {
     const assetPath = new URL(ogImage).pathname.replace(/^\//, '');
     if (!fs.existsSync(path.join('public', assetPath)) && !fs.existsSync(path.join('dist', assetPath))) issues.push(`${pathname} missing OG image ${assetPath}`);
   }
@@ -49,11 +49,11 @@ for (const pathname of paths) {
   }
   if (!title) issues.push(`${pathname} missing title`);
   if (!description) issues.push(`${pathname} missing description`);
-  if (/\b(operator|enemy|bullet|recoil|weapon|headshot|bite.assist|skeleton|loot esp|team fight|grow server|pvp)\b/i.test(`${title} ${description}`)) issues.push(`${pathname} shooter language in metadata: ${title}`);
+  if (/\b(operator|enemy|bullet|recoil|weapon|headshot|bite.assist|skeleton|team fight|grow server|pvp)\b/i.test(`${title} ${description}`)) issues.push(`${pathname} out-of-game language in metadata: ${title}`);
   if (description.length > 150) issues.push(`${pathname} description ${description.length} chars`);
   if (title.length > 60) issues.push(`${pathname} title ${title.length} chars`);
   if (!canonical) issues.push(`${pathname} missing canonical`);
-  if (!robots.includes('noindex') && canonical !== `https://buyfragpunkcheats.com${pathname}`) issues.push(`${pathname} indexable canonical ${canonical}`);
+  if (!robots.includes('noindex') && canonical !== `https://cheatsdbd.org${pathname}`) issues.push(`${pathname} indexable canonical ${canonical}`);
   if (robots.includes('noindex') && hreflang.length) issues.push(`${pathname} noindex with hreflang`);
   for (const image of images) if (!/\balt="[^"]*"/i.test(image)) issues.push(`${pathname} image missing alt ${attr(image, 'src')}`);
   pages.push({ pathname, title, description, robots, canonical, hreflang });

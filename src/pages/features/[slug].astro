@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { featurePages, getFeaturePage } from '../../data/features';
+import { fitMetaDescription, fitMetaTitle } from '../../config/seo';
+import { breadcrumbSchema, webPageSchema } from '../../utils/schema';
+
+export function getStaticPaths() {
+  return featurePages.map((feature) => ({ params: { slug: feature.slug } }));
+}
+
+const feature = getFeaturePage(Astro.params.slug!);
+if (!feature) return Astro.redirect('/features/');
+
+const title = fitMetaTitle(feature.metaTitle, '');
+const description = fitMetaDescription(feature.metaDescription, 150);
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Products', path: '/products/dbd-cheats/' },
+  { name: 'Features', path: '/features/' },
+  { name: feature.label, path: `/features/${feature.slug}/` },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  jsonLd={[
+    webPageSchema({ name: title, description, url: `/features/${feature.slug}/` }),
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <main class="mx-auto max-w-6xl px-5 py-8 md:py-12">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <header class="mx-auto mt-7 max-w-3xl text-center">
+      <a href="/features/" class="text-sm font-semibold text-primary hover:underline">All features</a>
+      <p class="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">{feature.section}</p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight md:text-4xl">{feature.title}</h1>
+      <p class="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">{feature.summary}</p>
+    </header>
+
+    <div class="mx-auto mt-8 grid max-w-5xl gap-4 md:grid-cols-2">
+      {feature.screenshots.map((screenshot) => (
+        <figure class="overflow-hidden rounded-2xl border border-border/70 bg-card/60">
+          <img src={screenshot.src} alt={screenshot.alt} width="640" height="400" loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover" />
+          <figcaption class="px-4 py-2.5 text-xs text-muted-foreground">Existing product screenshot</figcaption>
+        </figure>
+      ))}
+    </div>
+
+    <div class="mx-auto mt-8 grid max-w-5xl gap-4 lg:grid-cols-[1.2fr_0.8fr]">
+      <section class="rounded-2xl border border-border/70 bg-card/60 p-5 sm:p-6" aria-labelledby="feature-explainer-title">
+        <h2 id="feature-explainer-title" class="text-xl font-bold">What it does</h2>
+        <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{feature.explanation}</p>
+        <p class="mt-4 rounded-xl border border-border/60 bg-muted/30 p-3 text-sm leading-relaxed">
+          <strong>Availability:</strong> {feature.availability}
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-border/70 bg-card/60 p-5 sm:p-6" aria-labelledby="feature-settings-title">
+        <h2 id="feature-settings-title" class="text-xl font-bold">Published options and settings</h2>
+        <ul class="mt-3 space-y-2 text-sm text-muted-foreground">
+          {feature.settings.map((setting) => <li class="flex gap-2"><span class="text-primary" aria-hidden="true">•</span><span>{setting}</span></li>)}
+        </ul>
+      </section>
+    </div>
+
+    <div class="mx-auto mt-7 flex max-w-5xl flex-wrap items-center justify-between gap-3 rounded-2xl border border-border/70 bg-card/60 p-4 sm:p-5">
+      <p class="text-sm text-muted-foreground">Check the current listing before choosing a plan.</p>
+      <a href={feature.productHref} class="inline-flex items-center rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90">
+        {feature.productLabel}
+      </a>
+    </div>
+
+    <nav class="mx-auto mt-8 flex max-w-5xl flex-wrap gap-2" aria-label="Other feature pages">
+      {featurePages.filter((item) => item.slug !== feature.slug).map((item) => (
+        <a href={`/features/${item.slug}/`} class="rounded-full border border-border px-3 py-1.5 text-xs font-medium text-muted-foreground hover:border-primary/60 hover:text-primary">
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  </main>
+</BaseLayout>

@@ -41,7 +41,7 @@ const {
   title = t.site.title,
   description = t.site.description,
   ogImage = DEFAULT_OG_IMAGE,
-  ogImageAlt = 'fragpunk site logo',
+  ogImageAlt = 'Dead by Daylight site logo',
   ogImageWidth = DEFAULT_OG_IMAGE_WIDTH,
   ogImageHeight = DEFAULT_OG_IMAGE_HEIGHT,
   ogType = 'website',
@@ -103,8 +103,14 @@ const robotsContent = noindex
     <meta name="googlebot" content={robotsContent} />
     <meta name="theme-color" content="#CE422B" />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="en" href={canonical} />
-    <link rel="alternate" hreflang="x-default" href={canonical} />
+    {
+      !noindex && (
+        <>
+          <link rel="alternate" hreflang="en" href={canonical} />
+          <link rel="alternate" hreflang="x-default" href={canonical} />
+        </>
+      )
+    }
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -114,8 +120,8 @@ const robotsContent = noindex
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="text/plain" title="LLM site map" href="/llms.txt" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="icon" type="image/webp" href="/brand-logo.webp" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=navbar-logo-2" />
+    <link rel="icon" type="image/webp" href="/images/dead-by-daylight-logo.webp" />
+    <link rel="apple-touch-icon" href="/images/dead-by-daylight-logo.webp" />
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

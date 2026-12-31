@@ -13,9 +13,9 @@ import { EDITORIAL_FINISHES } from './blog/editorialFinishes';
 import { DETAILED_GUIDES } from './blog/detailedGuides';
 import { KEYWORD_TOPIC_ADDITIONS } from './blog/keywordTopicAdditions';
 import { getEffectiveReadTime } from './blog/meta';
-import { fragpunkGuideFor } from './blog/fragpunkGuides';
+import { dbdGuideFor } from './blog/dbdGuides';
 import { replacementGuideFor, REPLACEMENT_GUIDE_SLUGS } from './blog/replacementGuidePosts';
-import { fragpunk_KEYWORD_INTENT_NOTES } from './blog/fragpunkKeywordIntentNotes';
+import { dbd_KEYWORD_INTENT_NOTES } from './blog/dbdKeywordIntentNotes';
 import { GUIDE_PRACTICE_NOTES, GUIDE_EXTRA_NOTES } from './blog/guidePracticeNotes';
 import type { BlogBlock } from './blog/types';
 
@@ -94,8 +94,8 @@ function removeTierComparisons(post: (typeof rawBlogPosts)[number]): (typeof raw
 function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPosts)[number] {
   const replacementGuide = replacementGuideFor(post);
   if (replacementGuide) return replacementGuide;
-  const fragpunkGuide = fragpunkGuideFor(post);
-  if (fragpunkGuide) return fragpunkGuide;
+  const dbdGuide = dbdGuideFor(post);
+  if (dbdGuide) return dbdGuide;
   const image = resolveBlogGuideCover(post.slug, post.image);
   const imageAlt = altForBlogCoverPath(image, post.title) || defaultBlogCoverAlt(post.title);
   const body = [
@@ -117,7 +117,7 @@ export const blogPosts = rawBlogPosts.map(enrichBlogPost).map(removeTierComparis
   if (REPLACEMENT_GUIDE_SLUGS.has(post.slug)) {
     return { ...post, readTime: getEffectiveReadTime(post) };
   }
-  const keywordNotes = fragpunk_KEYWORD_INTENT_NOTES[post.slug] ?? [];
+  const keywordNotes = dbd_KEYWORD_INTENT_NOTES[post.slug] ?? [];
   const note = GUIDE_PRACTICE_NOTES[post.slug];
   if (!note && keywordNotes.length === 0) {
     return { ...post, readTime: getEffectiveReadTime(post) };

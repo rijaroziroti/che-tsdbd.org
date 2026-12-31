@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase fragpunk shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase Dead by Daylight shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('fragpunk-raid-5')),
-  vehicleEsp: fromMedia(blogMediaById('fragpunk-raid-4')),
-  combatOverlay: fromMedia(blogMediaById('fragpunk-raid-2')),
-  aimbotFov: fromMedia(blogMediaById('fragpunk-raid-6')),
-  airEsp: fromMedia(blogMediaById('fragpunk-raid-1')),
-  groundEsp: fromMedia(blogMediaById('fragpunk-raid-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('fragpunk-raid-7')),
-  hackResults: fromMedia(blogMediaById('fragpunk-raid-2')),
-  menuVisuals: fromMedia(blogMediaById('fragpunk-raid-3')),
-  menuWorld: fromMedia(blogMediaById('fragpunk-raid-5')),
-  menuAimbot: fromMedia(blogMediaById('fragpunk-raid-6')),
-  menuMisc: fromMedia(blogMediaById('fragpunk-raid-1')),
+  espMapOverlay: fromMedia(blogMediaById('dbd-trial-5')),
+  skinPreview: fromMedia(blogMediaById('dbd-trial-4')),
+  combatOverlay: fromMedia(blogMediaById('dbd-trial-2')),
+  aimbotFov: fromMedia(blogMediaById('dbd-trial-6')),
+  aimAssist: fromMedia(blogMediaById('dbd-trial-1')),
+  playerEsp: fromMedia(blogMediaById('dbd-trial-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('dbd-trial-7')),
+  espOverview: fromMedia(blogMediaById('dbd-trial-2')),
+  menuVisuals: fromMedia(blogMediaById('dbd-trial-3')),
+  menuWorld: fromMedia(blogMediaById('dbd-trial-5')),
+  menuAimbot: fromMedia(blogMediaById('dbd-trial-6')),
+  menuMisc: fromMedia(blogMediaById('dbd-trial-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://buyfragpunkcheats.com';
+const ORIGIN = 'https://cheatsdbd.org';
 const failures = [];
 const passes = [];
 
@@ -95,15 +95,15 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/buyfragpunkcheats\.com\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://buyfragpunkcheats.com/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (buyfragpunkcheats.com)');
+if (!/Sitemap:\s*https:\/\/buydbdcheats\.com\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://cheatsdbd.org/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (cheatsdbd.org)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
 const llmsHosts = [...llms.matchAll(/https?:\/\/([^/\s)]+)/g)].map((match) => match[1].toLowerCase());
-if (!llmsHosts.includes('buyfragpunkcheats.com') || llmsHosts.some((host) => host !== 'buyfragpunkcheats.com')) {
-  fail('llms.txt', 'must use buyfragpunkcheats.com only (no other cheat domains)');
-} else if (/\/products\/fragpunk-cheats\/elite\//.test(llms)) {
+if (!llmsHosts.includes('cheatsdbd.org') || llmsHosts.some((host) => host !== 'cheatsdbd.org')) {
+  fail('llms.txt', 'must use cheatsdbd.org only (no other cheat domains)');
+} else if (/\/products\/dbd-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
 

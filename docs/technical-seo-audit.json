@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T20:29:17.230Z",
-  "origin": "https://buyfragpunkcheats.com",
-  "htmlFiles": 84,
-  "sitemapPathCount": 59,
-  "indexableCount": 56,
+  "generatedAt": "2026-12-31T13:07:53.961Z",
+  "origin": "https://cheatsdbd.org",
+  "htmlFiles": 96,
+  "sitemapPathCount": 71,
+  "indexableCount": 68,
   "excludedCount": 28,
   "checks": [
     {
       "id": "robots",
-      "label": "Sitemap directive (HTTPS .com)",
+      "label": "Sitemap directive (HTTPS .org)",
       "ok": true,
       "detail": ""
     },
@@ -106,7 +106,7 @@
       "id": "index",
       "label": "Indexability summary",
       "ok": true,
-      "detail": "56 indexable, 28 excluded/noindex in 84 HTML files"
+      "detail": "68 indexable, 28 excluded/noindex in 96 HTML files"
     }
   ]
 }

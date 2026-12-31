@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("fragpunk cheat products hub", ROUTES.products);
-const productsHubAlt = link("main fragpunk products catalog", ROUTES.products);
+const productsHub = link("Dead by Daylight cheat products hub", ROUTES.products);
+const productsHubAlt = link("main Dead by Daylight products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("fragpunk skin changer", "/go/skin-changer/");
+const skin = link("Dead by Daylight skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("fragpunk buy guides archive", ROUTES.blog);
+const blog = link("Dead by Daylight buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
 const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "fragpunk cheats features guide",
+  "Dead by Daylight cheats features guide",
   blogPostPath("features"),
 );
 const guideRunnerRoles = link("Runner abilities and roles guide", blogPostPath("runner-roles"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "fragpunk patch day checklist",
+  "Dead by Daylight patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a fragpunk cheat subscription worth it",
+  "is a Dead by Daylight cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -89,9 +89,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if fragpunk cheats are online?",
+    q: "Where do I check if Dead by Daylight cheats are online?",
     a: a(
-      "The status line is on buyfragpunkcheats.com and in the Discord #status channel. Always check it after a fragpunk update, a major patch, or a anti-cheat update.",
+      "Check the status page on cheatsdbd.org or the Discord #status channel. Check again after a game or anti-cheat update.",
     ),
   },
   {
@@ -100,16 +100,16 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching fragpunk, and start the loader before the game so anti-cheat sees a clean launch order.",
+      "After checkout, the portal gives you the loader, setup guide, and saved profiles. Read the guide first and follow its launch steps.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using FragPunk cheats?",
+    q: "Can I get banned using Dead by Daylight cheats?",
     a: a(
-      "Our cheats are regularly maintained to keep up with game updates, and we work to minimize detection risks. The HWID spoofer provides an additional layer of protection against hardware bans. However, no cheat or spoofer is 100% undetectable, and bans are always possible.",
+      "Yes, there is always a risk of getting banned when using cheats without a HWID spoofer. Our cheat receives regular anti-cheat updates, and the HWID spoofer is designed to change hardware identifiers. However, neither can guarantee protection against bans.",
     ),
   },
   {
@@ -118,7 +118,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "fragpunk on Windows PC for PC, Windows 10/11 64-bit only. fragpunk console editions, macOS and Linux are not supported.",
+      "Windows 10 or 11, 64-bit, on PC. Console, macOS, and Linux versions are not supported.",
     ),
   },
   {
@@ -127,7 +127,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqLicenseMove",
     q: "Can I move my license to a new PC?",
     a: a(
-      "Yes, use the HWID reset in your portal or open a Discord ticket. Limits depend on your tier.",
+      "Usually. Request an HWID reset in the portal or contact support on Discord. The number of resets depends on your plan.",
     ),
   },
   {
@@ -135,14 +135,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("fragpunk Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("Dead by Daylight Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is fragpunk ESP and what does it show?",
-    a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add aim assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
+    q: "What is Dead by Daylight ESP and what does it show?",
+    a: `ESP adds on-screen markers for players and selected objects. The exact options depend on the current build. ${lite} is the awareness plan; ${pro} adds aim options. See the ${guideEsp} or check the ${litePage} for the current list.`,
     scopes: ["lite", "pro"],
   },
   {
@@ -150,14 +150,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "esp",
     icon: "faqEspVsScripts",
     q: "What is the difference between ESP and combat assist?",
-    a: `ESP and map overlay are information overlays, they never move your mouse. Combat assist, Aim assist and aim timing assist are aim assist modules on ${pro} and ${pro}. You can run ESP-only on ${lite} and keep a much quieter footprint in a match.`,
+    a: `ESP and map overlays show information on screen. Aim options affect how the game responds to your input. Check the ${pro} page for current aim features; ${lite} is the ESP-focused plan.`,
   },
   {
     id: "which-tier-esp",
     topic: "plans",
     icon: "faqWhichTierEsp",
     q: "Which tier do I need for ESP only?",
-    a: `${lite} is listed for player-awareness features. ${pro} adds aim controls. Skin and other utilities may be separate products; confirm the current module list with support before checkout.`,
+    a: `${lite} is the ESP-focused plan. ${pro} adds aim options. Skin tools and other utilities are separate, so check the product list before checkout.`,
     scopes: ["lite"],
   },
   {
@@ -165,7 +165,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "scripts",
     icon: "faqWhichTierScripts",
     q: "Which tier includes Combat assist and aim timing assist?",
-    a: `${pro} ships aim assist / precision combat assist, target select, strike timing helpers and aim timing assist. ${pro} includes everything in Pro plus objective helpers and Skin unlock. ${lite} has no aim assist, it is overlay only.`,
+    a: `${pro} includes the listed aim options and ESP. ${lite} is for overlays and does not include aim assist. Check the product page for the current feature list.`,
     scopes: ["pro"],
   },
   {
@@ -173,14 +173,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "scripts",
     icon: "faqEspVsScripts",
     q: "Combat assist or Aim assist, which should I use?",
-    a: `Hard combat assist snaps aim and shot placement more aggressively and looks obvious in replays. Aim assist only nudges shot placement toward the target with smoothing, which looks closer to a human. Start with Aim assist, a small FOV and a humanized smoothing value. See the ${guideAimbot}.`,
+    a: `Aim options can feel different from one setup to another. Start gently, change one setting at a time, and stop if the result feels off. The ${guideAimbot} explains the listed controls.`,
     scopes: ["pro"],
   },
   {
     id: "no-aim timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does aim timing assist work in fragpunk?",
+    q: "How does aim timing assist work in Dead by Daylight?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
@@ -188,7 +188,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "match-prep",
     topic: "plans",
     icon: "faqRankTiers",
-    q: "What should I check before a FragPunk match?",
+    q: "What should I check before a Dead by Daylight match?",
     a: `Check your controls, game version, and current status notes after an update. For team roles, read ${guideRunnerRoles} and pick one job to focus on this match. Change one setting at a time so you can tell what helped.`,
   },
   {
@@ -210,9 +210,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are fragpunk cheats guaranteed?",
+    q: "Are Dead by Daylight cheats guaranteed?",
     a: a(
-      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each fragpunk update and understand the account risk before use.",
+      "No. A status label is not a safety guarantee. Check the latest update notes and remember that third-party tools can put your account at risk.",
     ),
   },
   {
@@ -221,7 +221,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqEspSafer",
     q: "Is ESP-only safer than combat assist?",
     a: a(
-      "ESP is quieter than an obvious combat assist or perfect green-timing pattern in a replay, but it is still a cheat. Opponents, clips and anti-cheat do not ignore overlays because aim assist is off. Conservative presets and sensible reaction timing reduce reports.",
+      "Using ESP without aim options does not make it safe. Other players can still notice unusual information or behavior, and account action is possible.",
     ),
   },
   {
@@ -236,15 +236,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "hwid-after-ban",
     topic: "safety",
     icon: "faqHwidWhen",
-    q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Windows PC account with fragpunk, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    q: "Do I need a new account and a spoofer after a game ban?",
+    a: `It depends on the restriction. A device restriction is different from an account ban. Read the ${guideHwid} and check the official notice before buying anything.`,
   },
   {
     id: "ugc-what",
     topic: "products",
     icon: "faqUgcWhat",
     q: "What is UGC?",
-    a: `${ugc} (Unban & Governance Control) is an appeal workspace for anti-cheat and game bans and Windows PC restrictions, custom workflows and case tracking, not a guaranteed unban service.`,
+    a: `${ugc} is a workspace for organizing appeal notes, screenshots, and timelines. It cannot remove a ban or promise an appeal will succeed.`,
     scopes: ["ugc"],
   },
   {
@@ -252,22 +252,22 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqSkinChanger",
     q: "Does Skin unlock modify my Windows PC inventory?",
-    a: `${skin} previews character skins and cosmetics locally on your client. Other players see your real inventory. Check the current product page for supported items and setup details.`,
+    a: `${skin} changes the local preview on your PC. It does not add anything to your account, and other players may see your actual inventory. Check the product page for supported items.`,
     scopes: ["pro"],
   },
   {
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the fragpunk install?",
-    a: `fragpunk Cheats runs external with cloud config sync, no files are written into the fragpunk install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the Dead by Daylight install?",
+    a: `Dead by Daylight Cheats runs external with cloud config sync, no files are written into the Dead by Daylight install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as fragpunk cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid fragpunk cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as Dead by Daylight cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid Dead by Daylight cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -303,9 +303,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "anti-cheat-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or fragpunk update?",
+    q: "What should I do after a anti-cheat or Dead by Daylight update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new fragpunk version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new Dead by Daylight version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
@@ -313,7 +313,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "setup",
     icon: "faqEacUpdate",
     q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify fragpunk files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    a: `Not necessarily. Verify Dead by Daylight files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,7 +321,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and fragpunk client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and Dead by Daylight client build. Staff walk through loader setup live.",
     ),
   },
   {
@@ -329,7 +329,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqServerModes",
     q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which fragpunk modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    a: `Mode compatibility can change. Ask support which Dead by Daylight modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private fragpunk cheats?",
+    q: "What are private Dead by Daylight cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. fragpunk Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. Dead by Daylight Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "fragpunk topics",
-    title: "Browse fragpunk cheat answers by category",
+    eyebrow: "Dead by Daylight topics",
+    title: "Browse Dead by Daylight cheat answers by category",
     subtitle:
-      "Filter fragpunk plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter Dead by Daylight plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate fragpunk cheats from buyfragpunkcheats.com tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate Dead by Daylight cheats from cheatsdbd.org tiers, and carries ban risk.",
       ),
     },
     {
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each fragpunk update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each Dead by Daylight update or major patch.",
       ),
     },
   ],
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-anti-cheat",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a fragpunk patch?",
+      q: "How fast do builds update after a Dead by Daylight patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after fragpunk update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after Dead by Daylight update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -761,7 +761,7 @@ const productsHubPageFaqs: SiteFaqItem[] = [
     id: "hub-utilities-separate",
     topic: "products",
     icon: "faqHwidWhen",
-    q: "Are HWID Spoofer and UGC included with a FragPunk product?",
+    q: "Are HWID Spoofer and UGC included with a Dead by Daylight product?",
     a: a(
       "No. HWID Spoofer, UGC appeal tools, skin preview, and Cloud DMA are separate utilities with their own listings. Check each product page for its purpose, requirements, and current availability.",
     ),
@@ -784,7 +784,7 @@ const blogHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBlogGuideStart",
     q: "Where should I start on the guides page?",
     a: a(
-      "Start with the basic FragPunk guide, then open the settings, aim practice, or patch-day article that matches your question. Each guide focuses on one topic and links to related help.",
+      "Start with the basic Dead by Daylight guide, then open the settings, aim practice, or patch-day article that matches your question. Each guide focuses on one topic and links to related help.",
     ),
   },
   {
@@ -841,7 +841,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqExternalLoader",
     q: "The game or loader will not start—what should I send support?",
     a: a(
-      "Copy the full error message, verify fragpunk files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
+      "Copy the full error message, verify Dead by Daylight files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
     ),
   },
   {
@@ -850,7 +850,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBanRisk",
     q: "Can support guarantee my account is safe?",
     a: a(
-      "Our team regularly updates the cheats to keep up with anti-cheat changes. Using an HWID spoofer adds another layer of protection against hardware bans. However, no support team can guarantee complete account safety or zero ban risk.",
+      "Our cheat receives regular anti-cheat compatibility updates to help reduce detection risks. Using a HWID spoofer may provide an additional layer of protection, but no tool can guarantee complete account safety.",
     ),
   },
 ];
@@ -872,9 +872,9 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     id: "reviews-verified",
     topic: "products",
     icon: "faqAfterBuy",
-    q: "What does “Product listed” mean on a review?",
+    q: "What does the product label on a review mean?",
     a: a(
-      "It means the reviewer tagged which listing their feedback is about—Lite, Pro, HWID, UGC, or similar. It is a label for browsing, not independent proof that we verified their purchase.",
+      "It shows which product the review is about, so you can browse the feedback. The label does not mean we independently verified the purchase.",
     ),
   },
   {
@@ -883,7 +883,7 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     icon: "faqComparePlans",
     q: "How do I find reviews for a specific product?",
     a: a(
-      "Use the product filters above the review grid. Choose fragpunk cheats for general tier feedback, or filter by HWID Spoofer and UGC when you care about utilities. Star filters narrow by rating.",
+      "Use the filters above the reviews. Pick a product or rating to narrow the list.",
     ),
   },
   {
@@ -892,7 +892,7 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBanRisk",
     q: "Are these reviews a guarantee for your account?",
     a: a(
-      "These reviews are based on customer experiences, and many users report smooth use without issues. Every account is different, though, so we cannot guarantee the same results for everyone.",
+      "All our reviews are authentic and shared by real customers. If other users have had a smooth experience without issues, you can expect a similar experience. However, every account is different, and we cannot guarantee zero risk.",
     ),
   },
   {
@@ -901,7 +901,7 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "Can I share feedback after I buy?",
     a: a(
-      "Yes. Contact support with your order reference if you want your experience considered for this page. Include your tier, game version, and whether status showed Online when you downloaded.",
+      "Yes. Contact support with your order reference and a short note about your experience. You can include your product and game version too.",
     ),
   },
 ];

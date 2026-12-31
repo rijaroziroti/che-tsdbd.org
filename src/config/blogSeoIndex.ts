@@ -2,10 +2,10 @@
  * Thin or supporting blog URLs: noindex + canonical to the primary guide (avoids cannibalization).
  */
 export const BLOG_CANONICAL_ALIASES: Record<string, string> = {
-  'buy-fragpunk-combat-assist-ranked': '/blog/buy-guide/',
-  'fragpunk-combat-assist-silent-magic-bullet': '/blog/recoil/',
-  'fragpunk-resources-aim': '/blog/recoil/',
-  'fragpunk-esp-ESP': '/blog/esp/',
+  'buy-dbd-combat-assist-ranked': '/blog/buy-guide/',
+  'dbd-combat-assist-silent-magic-bullet': '/blog/recoil/',
+  'dbd-resources-aim': '/blog/recoil/',
+  'dbd-esp-ESP': '/blog/esp/',
   roles: '/blog/runner-roles/',
   vehicles: '/blog/map-overlay/',
   cameras: '/blog/fov/',

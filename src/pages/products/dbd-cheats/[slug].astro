@@ -30,7 +30,7 @@ const metaDescription = fitMetaDescription(seoEntry?.description ?? product.desc
 const inCatalog = isCatalogProductSlug(product.slug);
 /** Short crumb label — full SEO string stays in <title>. */
 const crumbName =
-  product.kind === 'tier' ? `fragpunk ${product.name}` : product.name;
+  product.kind === 'tier' ? `Dead by Daylight ${product.name}` : product.name;
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
@@ -43,7 +43,7 @@ const breadcrumbs = [
   description={metaDescription}
   noindex={!inCatalog}
   ogImage={DEFAULT_OG_IMAGE}
-  ogImageAlt="fragpunk site logo"
+  ogImageAlt="Dead by Daylight site logo"
   ogImageWidth={1024}
   ogImageHeight={1024}
   jsonLd={

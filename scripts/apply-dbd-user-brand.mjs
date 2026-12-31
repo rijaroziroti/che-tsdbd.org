@@ -10,8 +10,8 @@ fs.writeFileSync(svgPath, svg);
 const imageDir = path.join(root, 'public/images');
 
 await sharp(logoPath).resize(512, 512, { fit: 'contain' }).png().toFile(path.join(root, 'public/logo.png'));
-await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'fragpunk-user-logo.png'));
-await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'fragpunk-mark-transparent.png'));
+await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'dbd-user-logo.png'));
+await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'dbd-mark-transparent.png'));
 await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(root, 'public/forum-logo.png'));
 await sharp(logoPath).resize(256, 256, { fit: 'contain' }).webp({ quality: 88 }).toFile(path.join(root, 'public/forum-logo.webp'));
 
@@ -25,7 +25,7 @@ await sharp(logoPath).resize(192, 192, { fit: 'contain' }).png().toFile(path.joi
 await sharp(logoPath).resize(512, 512, { fit: 'contain' }).png().toFile(path.join(root, 'public/android-chrome-512x512.png'));
 await sharp(logoPath).resize(32, 32, { fit: 'contain' }).png().toFile(path.join(root, 'public/favicon.png'));
 await sharp(logoPath).resize(32, 32, { fit: 'contain' }).png().toFile(path.join(root, 'public/favicon-gun.png'));
-await sharp(logoPath).resize(32, 32, { fit: 'contain' }).png().toFile(path.join(root, 'public/favicon-fragpunk.png'));
+await sharp(logoPath).resize(32, 32, { fit: 'contain' }).png().toFile(path.join(root, 'public/favicon-dbd.png'));
 const icoPng = await sharp(logoPath).resize(32, 32, { fit: 'contain' }).png().toBuffer();
 const icoHeader = Buffer.alloc(22);
 icoHeader.writeUInt16LE(0, 0);
@@ -40,17 +40,17 @@ icoHeader.writeUInt32LE(22, 18);
 fs.writeFileSync(path.join(root, 'public/favicon.ico'), Buffer.concat([icoHeader, icoPng]));
 
 for (const name of [
-  'fragpunk-gun-cutout.png', 'fragpunk-gun-logo.png', 'fragpunk-logo-cutout.png',
-  'fragpunk-logo-transparent.png', 'fragpunk-logo.png', 'fragpunk-round-logo.png',
-  'nav-fragpunk-brand.png', 'favicon-source.png',
+  'dbd-gun-cutout.png', 'dbd-gun-logo.png', 'dbd-logo-cutout.png',
+  'dbd-logo-transparent.png', 'dbd-logo.png', 'dbd-round-logo.png',
+  'nav-dbd-brand.png', 'favicon-source.png',
 ]) {
   await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, name));
 }
-await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'fragpunk-navbar-gun.png'));
-await sharp(logoPath).resize(256, 256, { fit: 'contain' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'fragpunk-navbar-gun.webp'));
-await sharp(logoPath).resize(512, 512, { fit: 'contain' }).png().toFile(path.join(imageDir, 'nav-fragpunk-brand.png'));
-await sharp(logoPath).resize(512, 512, { fit: 'contain' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'nav-fragpunk-brand.webp'));
-await sharp(logoPath).resize(960, 240, { fit: 'contain', background: '#101820' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'fragpunk-navbar-logo.webp'));
-fs.copyFileSync(svgPath, path.join(imageDir, 'fragpunk-brand.svg'));
+await sharp(logoPath).resize(256, 256, { fit: 'contain' }).png().toFile(path.join(imageDir, 'dbd-navbar-gun.png'));
+await sharp(logoPath).resize(256, 256, { fit: 'contain' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'dbd-navbar-gun.webp'));
+await sharp(logoPath).resize(512, 512, { fit: 'contain' }).png().toFile(path.join(imageDir, 'nav-dbd-brand.png'));
+await sharp(logoPath).resize(512, 512, { fit: 'contain' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'nav-dbd-brand.webp'));
+await sharp(logoPath).resize(960, 240, { fit: 'contain', background: '#101820' }).webp({ quality: 88 }).toFile(path.join(imageDir, 'dbd-navbar-logo.webp'));
+fs.copyFileSync(svgPath, path.join(imageDir, 'dbd-brand.svg'));
 fs.copyFileSync(svgPath, path.join(root, 'public/favicon.svg'));
-console.log('Generated FragPunk brand assets from public/user-logo.png');
+console.log('Generated dbd brand assets from public/user-logo.png');

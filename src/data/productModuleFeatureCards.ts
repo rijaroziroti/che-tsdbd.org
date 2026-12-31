@@ -25,19 +25,19 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     features: [
       {
         title: 'Target Selection',
-        desc: 'Prioritize visible rival FragPunk and FragPunk units during a firefight.',
+        desc: 'The Pro listing includes target selection for its aim controls. Check the product page for current options.',
       },
       {
         title: 'Aim Assistance',
-        desc: 'Support more consistent shots in CQB and rooftop exchanges.',
+        desc: 'The Pro listing names soft aim and an aim-assist curve helper.',
       },
       {
-        title: 'aim timing',
-        desc: 'Review timing when firing and pushing during engagements.',
+        title: 'FOV and smoothing',
+        desc: 'Review the listed FOV circle, smoothing, and delay controls.',
       },
       {
-        title: 'Movement & Timing',
-        desc: 'Keep movement responsive while staying in control in close-range raids.',
+        title: 'Saved settings',
+        desc: 'The Pro listing includes saved settings. Confirm current behavior on the product page.',
       },
     ],
   },
@@ -49,19 +49,19 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     features: [
       {
         title: 'Player Awareness',
-        desc: 'Clear player indicators with distance for better raid awareness.',
+        desc: 'Lite lists player indicators with names and distance labels.',
       },
       {
         title: 'Team Identification',
-        desc: 'Distinguish squadmates from rival teams during intense fights.',
+        desc: 'Use the listed team and opponent markers to tell player groups apart.',
       },
       {
         title: 'Distance Indicators',
-        desc: 'Quickly read threat range during loot runs and extractions.',
+        desc: 'Read the distance labels named in the current Lite feature list.',
       },
       {
         title: 'Visual Clarity',
-        desc: 'Keep raider and objective markers readable in stacked fights.',
+        desc: 'Adjust marker visibility and team colors using the listed display controls.',
       },
     ],
   },
@@ -72,20 +72,20 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     href: `${PRODUCT_BASE}lite/`,
     features: [
       {
-        title: 'Map Awareness',
-        desc: 'Understand extract routes, breach paths, and key zones on each map.',
+        title: 'Radar and map awareness',
+        desc: 'Lite lists a radar-style overlay and map-awareness settings. Check current details.',
       },
       {
-        title: 'Enemy Activity',
-        desc: 'Stay informed about nearby FragPunk and third-party pushes.',
+        title: 'Player markers',
+        desc: 'Review the player and role markers named in the current product listing.',
       },
       {
-        title: 'Positioning Insights',
-        desc: 'Identify useful hold spots, rotate paths, and flank lanes.',
+        title: 'Distance labels',
+        desc: 'Use listed distance labels to read player spacing during a trial.',
       },
       {
-        title: 'Threat Awareness',
-        desc: 'Recognize high-risk areas and adjust before you commit to a push.',
+        title: 'Display controls',
+        desc: 'Confirm available visibility and color controls on the Lite product page.',
       },
     ],
   },
@@ -120,20 +120,20 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     href: '/blog/settings/',
     features: [
       {
-        title: 'Cloud Configs',
-        desc: 'Save preferred profiles and access them across supported PCs.',
+        title: 'Saved settings',
+        desc: 'The Pro listing names saved settings; cloud syncing is not listed.',
       },
       {
-        title: 'Graphics Presets',
-        desc: 'Use balanced settings for visual clarity and smooth FPS.',
+        title: 'Product setup',
+        desc: 'Follow the current Windows setup requirements and loader instructions.',
       },
       {
         title: 'Control Profiles',
-        desc: 'Organize sensitivity, keybinds, and control preferences.',
+        desc: 'Review published aim and display settings before changing your setup.',
       },
       {
-        title: 'Launcher Updates',
-        desc: 'Keep loader delivery and compatibility notes up to date in the portal.',
+        title: 'Update status',
+        desc: 'Check the status page after Dead by Daylight updates before using the loader.',
       },
     ],
   },
@@ -145,19 +145,19 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     features: [
       {
         title: 'Visual Settings',
-        desc: 'Adjust graphics and ESP display for a clearer raid view.',
+        desc: 'Review the listed ESP visibility and color controls for a clear display.',
       },
       {
-        title: 'Warmup Practice',
-        desc: 'Use short aim and movement drills before going live.',
+        title: 'Feature availability',
+        desc: 'Confirm which options are currently available before choosing a product.',
       },
       {
         title: 'Alt-Tab Stability',
-        desc: 'Switch between fragpunk, Discord, Steam, and the loader cleanly.',
+        desc: 'Switch between Dead by Daylight, Discord, Steam, and the loader cleanly.',
       },
       {
         title: 'Clean HUD Setup',
-        desc: 'Organize overlays for a less cluttered extraction run.',
+        desc: 'Keep the listed player markers readable and remove display items you do not need.',
       },
     ],
   },

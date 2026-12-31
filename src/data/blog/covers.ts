@@ -1,11 +1,11 @@
-import { fragpunk_IMAGE_URLS } from '../fragpunkImageUrls';
+import { dbd_IMAGE_URLS } from '../dbdImageUrls';
 
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use fragpunk-raid / fragpunk-operator assets.)
+ * (Hero carousel and article bodies use dbd-raid / dbd-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  ...fragpunk_IMAGE_URLS,
+  ...dbd_IMAGE_URLS,
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `fragpunk raid image for ${title}`;
+  return `Dead by Daylight raid image for ${title}`;
 }
 
 export function resolveBlogOgImage(image: string): string {

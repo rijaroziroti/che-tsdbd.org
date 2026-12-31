@@ -1,8 +1,8 @@
-# buyfr-gpunkcheats.com â€” FragPunk Cheats
+# cheatsdbd.org â€” dbd Cheats
 
-Storefront for **fragpunk** on Windows PC: product information, guides, reviews, and availability updates.
+Storefront for **dbd** on Windows PC: product information, guides, reviews, and availability updates.
 
-- **Domain:** [buyfragpunkcheats.com](https://buyfragpunkcheats.com)
+- **Domain:** [cheatsdbd.org](https://cheatsdbd.org)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` → static output in `dist/`
 - **QA:** `npm run qa:full` (build + SEO/indexing checks)

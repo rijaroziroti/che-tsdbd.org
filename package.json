@@ -1,5 +1,5 @@
 {
-  "name": "buyfragpunkcheats",
+  "name": "buydbdcheats",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -15,7 +15,7 @@
     "deploy": "npm run build && wrangler deploy",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "brand:logos": "node scripts/apply-fragpunk-user-brand.mjs",
+    "brand:logos": "node scripts/apply-dbd-user-brand.mjs",
     "qa": "node scripts/qa-checklist.mjs",
     "audit:blog-length": "node scripts/verify-blog-length.mjs",
     "qa:full": "npm run build && node scripts/qa-checklist.mjs && node scripts/verify-site-seo.mjs && node scripts/audit-seo-duplicates.mjs && node scripts/audit-indexation.mjs && node scripts/audit-all-links.mjs && node scripts/audit-supporting-blogs.mjs && node scripts/agentic-seo-audit-full.mjs",
@@ -25,7 +25,7 @@
     "audit:security": "node scripts/audit-security-headers.mjs",
     "audit:deploy": "node scripts/verify-deploy-fingerprint.mjs",
     "audit:eeat": "node scripts/eeat-signals.mjs",
-    "audit:psi": "node scripts/run-pagespeed.mjs https://buyfragpunkcheats.com/ mobile",
+    "audit:psi": "node scripts/run-pagespeed.mjs https://cheatsdbd.org/ mobile",
     "audit:post-deploy": "node scripts/audit-post-deploy.mjs",
     "audit:indexation": "node scripts/audit-indexation.mjs",
     "submission:check": "node scripts/submission-size.mjs"

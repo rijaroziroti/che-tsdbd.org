@@ -22,49 +22,49 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Confirm current fragpunk compatibility and availability with support before purchase.';
+  'Confirm current Dead by Daylight compatibility and availability with support before purchase.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'fragpunk Lite',
+    name: 'Dead by Daylight Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/fragpunk-cheats/lite/',
+    href: '/products/dbd-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'fragpunk Pro',
+    name: 'Dead by Daylight Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/fragpunk-cheats/pro/',
+    href: '/products/dbd-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/fragpunk-cheats/unlock-all/',
+    href: '/products/dbd-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/fragpunk-cheats/hwid-spoofer/',
+    href: '/products/dbd-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/fragpunk-cheats/ugc/',
+    href: '/products/dbd-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/fragpunk-cheats/utilities/',
+    href: '/products/dbd-cheats/utilities/',
   },
 ];

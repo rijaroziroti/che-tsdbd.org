@@ -1,16 +1,16 @@
-# FragPunk supporting blog indexation
+# dbd supporting blog indexation
 
 Supporting guides use `noindex` and canonicalize to the closest primary guide. The two replacement guides for weapons and inventory remain indexable with self-canonicals.
 
 | Supporting URL | Primary URL |
 | --- | --- |
 | `/blog/elite/` | `/blog/features/` |
-| `/blog/buy-fragpunk-combat-assist-ranked/` | `/blog/buy-guide/` |
-| `/blog/undetected-fragpunk-cheats/` | `/blog/are-fragpunk-cheats-safe/` |
-| `/blog/fragpunk-combat-assist-silent-magic-bullet/` | `/blog/recoil/` |
-| `/blog/fragpunk-resources-aim/` | `/blog/recoil/` |
-| `/blog/fragpunk-esp-ESP/` | `/blog/esp/` |
-| `/blog/fragpunk-anti-cheat-undetected/` | `/blog/are-fragpunk-cheats-safe/` |
+| `/blog/buy-dbd-combat-assist-ranked/` | `/blog/buy-guide/` |
+| `/blog/undetected-dbd-cheats/` | `/blog/are-dbd-cheats-safe/` |
+| `/blog/dbd-combat-assist-silent-magic-bullet/` | `/blog/recoil/` |
+| `/blog/dbd-resources-aim/` | `/blog/recoil/` |
+| `/blog/dbd-esp-ESP/` | `/blog/esp/` |
+| `/blog/dbd-anti-cheat-undetected/` | `/blog/are-dbd-cheats-safe/` |
 | `/blog/roles/` | `/blog/lite-vs-pro/` |
 | `/blog/vehicles/` | `/blog/map-overlay/` |
 | `/blog/cameras/` | `/blog/fov/` |

@@ -28,7 +28,7 @@ for (const file of files) {
   if (desc.length > 160) longDesc.push({ rel, len: desc.length });
   if (/application\/ld\+json/.test(html)) withSchema++;
   else if (!rel.includes('go')) withoutSchema++;
-  if (/FragPunk-menu|FragPunk-urban|lawmen|horse ESP/i.test(html)) legacy.push(rel);
+  if (/dbd-menu|dbd-urban|lawmen|horse ESP/i.test(html)) legacy.push(rel);
 }
 
 const out = {

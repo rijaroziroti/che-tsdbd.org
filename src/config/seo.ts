@@ -4,11 +4,11 @@ import { getPageSeoEntry, META_DESC_MAX } from './pageSeo';
 
 export const SITE_ORIGIN = `https://${t.site.domain}`;
 
-export const DEFAULT_OG_IMAGE = '/brand-logo.webp';
+export const DEFAULT_OG_IMAGE = '/images/dead-by-daylight-logo.webp';
 
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
 
-/** @example @buyfragpunkcheats */
+/** @example @buydbdcheats */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;
@@ -81,7 +81,7 @@ export function fitMetaDescription(input: string, max = META_DESC_MAX): string {
 /** Normalize game-name casing and keep a branded title inside the 60-character target. */
 export function fitMetaTitle(input: string, brand = t.site.name): string {
   const normalized = cleanMetaText(input)
-    .replace(/\bnba\s*2k26\b/gi, 'fragpunk')
+    .replace(/\bnba\s*2k26\b/gi, 'Dead by Daylight')
     .replace(/\besp\b/gi, 'ESP')
     .replace(/\bhwid\b/gi, 'HWID')
     .replace(/\bobs\b/gi, 'OBS')

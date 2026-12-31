@@ -21,7 +21,7 @@ const seoH1 = getPageH1(pagePath);
 const displayName =
   seoH1 ??
   (product.kind === 'tier'
-    ? `fragpunk ${product.name} Hacks`
+    ? `Dead by Daylight ${product.name} Hacks`
     : catalogCardTitle(product.slug, product.name));
 
 const badgePrimary =
@@ -29,7 +29,7 @@ const badgePrimary =
       ? 'HWID Spoofer'
       : product.slug === 'ugc'
         ? 'UGC recovery'
-        : product.badge || 'fragpunk';
+        : product.badge || 'Dead by Daylight';
 
 const badgeSecondary =
   product.category || product.tier || (product.kind === 'tier' ? 'Hacks' : 'Utility');
@@ -53,7 +53,7 @@ const lead = product.desc;
       <Icon name="arrowRight" size={16} />
     </Button>
     <div class="product-detail-header__links">
-      <a href="/products/fragpunk-cheats/details/">Product details</a>
+      <a href="/products/dbd-cheats/details/">Product details</a>
       <a href={productHub.path}>All products</a>
     </div>
     <p class="product-detail-header__note">Windows PC · Partner checkout · Instant portal access</p>

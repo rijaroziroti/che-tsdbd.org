@@ -1,6 +1,6 @@
 import { heroMediaLibrary } from './mediaLibrary';
 
-/** Homepage operator — Supabase fragpunk gameplay + skin changer captures. */
+/** Homepage operator — Supabase Dead by Daylight gameplay + skin changer captures. */
 export const heroGameplayImages = heroMediaLibrary.map((img) => ({
   src: img.src,
   alt: img.alt,

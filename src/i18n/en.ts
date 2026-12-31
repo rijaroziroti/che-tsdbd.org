@@ -6,11 +6,11 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'fragpunk Cheats',
-    domain: 'buyfragpunkcheats.com',
-    title: 'fragpunk Cheats & Hacks for PC | ESP & Status',
+    name: 'Dead by Daylight Cheats',
+    domain: 'cheatsdbd.org',
+    title: 'Dead by Daylight Cheats | Aimbot, ESP & Loader Status',
     description:
-      'Explore FragPunk PC tools, aim settings, and player awareness. Check current product status after game updates, then review details before checkout.',
+      'Explore Dead by Daylight PC tools, aim settings, and player awareness. Check current product status after game updates, then review details before checkout.',
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
@@ -24,13 +24,13 @@ export const en: Translations = {
   hero: {
     status: 'Live status',
     eyebrow: '',
-    title: 'FragPunk Cheats',
+    title: 'Dead by Daylight Cheats',
     subtitle:
       'Buy Windows undetected hacks featuring ESP, movement assistance, and soft aim. Explore additional products like HWID, UGC, and Skin Preview, with Cloud DMA and Spoofer available for separate purchase. Check the latest game status after every update and buy when your selected product is online.',
     ctaPrimary: 'Get access',
     ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
     ctaDiscord: 'Shop products',
-    modesLabel: 'fragpunk game modes',
+    modesLabel: 'Dead by Daylight game modes',
     modes: ['5v5 matches', 'Shard Cards', 'Runner abilities', 'Ranked play'],
     metrics: [
       { label: 'Capture settings', strong: 'Test locally' },
@@ -41,7 +41,7 @@ export const en: Translations = {
   },
   features: {
     eyebrow: 'Features',
-    title: 'What you get with fragpunk cheats',
+    title: 'What you get with Dead by Daylight cheats',
     subtitle:
       'Explore aim timing controls, movement tools, and separate utilities. Confirm current features, availability, and license terms before checkout.',
     items: [
@@ -56,7 +56,7 @@ export const en: Translations = {
           'Saved settings for different players and situations',
           'Check current feature support after updates',
         ],
-        tags: ['fragpunk aim timing', 'clean shots', 'shooting settings', 'loadout builds', 'gameplay support'],
+        tags: ['Dead by Daylight aim timing', 'clean shots', 'shooting settings', 'loadout builds', 'gameplay support'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1',
       },
       {
@@ -68,7 +68,7 @@ export const en: Translations = {
           'Map visibility and spacing cues',
           'Team filters and readable display settings',
         ],
-        tags: ['fragpunk player tracking', 'map awareness', 'distance indicators', 'team awareness', 'display settings'],
+        tags: ['Dead by Daylight player tracking', 'map awareness', 'distance indicators', 'team awareness', 'display settings'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1',
       },
       {
@@ -101,7 +101,7 @@ export const en: Translations = {
           'Trigger Bot: Fire when the crosshair lands on a target',
           'Stream Proof: Hide overlays from OBS capture',
         ],
-        tags: ['fragpunk radar', '2d radar fragpunk', 'radar fragpunk', 'skin changer', 'trigger bot'],
+        tags: ['Dead by Daylight radar', '2d radar Dead by Daylight', 'radar Dead by Daylight', 'skin changer', 'trigger bot'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-3',
       },
       {
@@ -145,15 +145,15 @@ export const en: Translations = {
   },
   whyUs: {
     eyebrow: 'Why us',
-    title: 'Why buyers stick with buyfragpunkcheats.com',
+    title: 'Why buyers stick with cheatsdbd.org',
     subtitle:
       'Game updates can change product compatibility. Check the current status, review available settings, and contact support when setup is unclear.',
-    usLabel: 'fragpunk cheats',
+    usLabel: 'Dead by Daylight cheats',
     otherLabel: 'Typical provider',
     rows: [
       {
         title: 'Patch-day loader updates',
-        desc: 'Check the current fragpunk product status and compatibility notes after each patch.',
+        desc: 'Check the current Dead by Daylight product status and compatibility notes after each patch.',
       },
       {
         title: 'Shot settings & controls',
@@ -180,7 +180,7 @@ export const en: Translations = {
       {
         value: '<24h',
         title: 'Patch turnaround',
-        desc: 'Average time to ship a loader build after major fragpunk or anti-cheat changes.',
+        desc: 'Average time to ship a loader build after major Dead by Daylight or anti-cheat changes.',
       },
       {
         value: '24/7',
@@ -190,7 +190,7 @@ export const en: Translations = {
       {
         value: '300+',
         title: 'Active users',
-        desc: 'fragpunk PC players running ESP, aim assist and utilities from buyfragpunkcheats.com.',
+        desc: 'Dead by Daylight PC players running ESP, aim assist and utilities from cheatsdbd.org.',
       },
     ],
   },
@@ -217,20 +217,20 @@ export const en: Translations = {
       },
       {
         step: 'Step 3',
-        title: 'Verify status & play fragpunk',
-        desc: 'Check the status page banner, launch fragpunk, and play with cloud-backed profiles saved in the portal.',
+        title: 'Verify status & play Dead by Daylight',
+        desc: 'Check the status page banner, launch Dead by Daylight, and play with cloud-backed profiles saved in the portal.',
       },
     ],
   },
   compatibility: {
     eyebrow: 'Platform support',
     title: 'Runs on your rig.',
-    subtitle: 'Check the status page banner before launching fragpunk after updates.',
-    items: ['Windows 10 & 11', 'fragpunk', 'Check game compatibility', 'Patch-ready status', 'Auto updater', 'Confirm delivery terms', 'live support', 'HWID spoofer', 'External cheat loader'],
+    subtitle: 'Check the status page banner before launching Dead by Daylight after updates.',
+    items: ['Windows 10 & 11', 'Dead by Daylight', 'Check game compatibility', 'Patch-ready status', 'Auto updater', 'Confirm delivery terms', 'live support', 'HWID spoofer', 'External cheat loader'],
   },
   cheats: {
     eyebrow: 'Combat access',
-    title: 'fragpunk cheats: Features, Pricing & Access',
+    title: 'Dead by Daylight cheats: Features, Pricing & Access',
     subtitle: 'Lite is awareness, Pro adds aim and strike timing help. Check status before you queue.',
     viewAll: 'Shop all products',
     explore: 'Get access',
@@ -239,7 +239,7 @@ export const en: Translations = {
         badge: 'Available',
         tier: 'Lite',
         name: 'Lite',
-        title: 'fragpunk Lite — ESP & Radar for PC',
+        title: 'Dead by Daylight Lite — ESP & Radar for PC',
         desc: 'Player ESP, spawn timers, radar, and FOV. Info on screen without anything moving your crosshair for you.',
         features: ['Player & spawn timer ESP', 'Radar overlay', 'FOV hack', 'Stream-proof mode'],
         more: 18,
@@ -250,7 +250,7 @@ export const en: Translations = {
         badge: 'Popular',
         tier: 'Pro',
         name: 'Pro',
-        title: 'fragpunk Pro — ESP, Scripts & Combat Tools',
+        title: 'Dead by Daylight Pro — ESP, Scripts & Combat Tools',
         desc: 'Everything in Lite plus aim assist, target priority, and strike timing profiles. The usual pick if you play invasion or pubs most nights.',
         features: ['All awareness modules', 'Shot assistance', 'Control profiles', 'Player positioning'],
         more: 28,
@@ -261,7 +261,7 @@ export const en: Translations = {
   },
   products: {
     eyebrow: 'Products',
-    title: 'All fragpunk Hack Products & Utilities',
+    title: 'All Dead by Daylight Hack Products & Utilities',
     subtitle:
       'Combat tiers plus HWID spoofer, UGC, loadout preview, and Cloud DMA. Each page lists what you get before checkout.',
     viewAll: 'Shop all products',
@@ -271,9 +271,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'System utility',
-        title: 'fragpunk HWID Spoofer — Reset Hardware After anti-cheat (anti-cheat) Ban',
+        title: 'Dead by Daylight HWID Spoofer — Reset Hardware After anti-cheat (anti-cheat) Ban',
         subtitle: 'HWID spoofer for PC after a anti-cheat hardware flag',
-        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the fragpunk.',
+        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the Dead by Daylight.',
         features: [
           'Spoofer & cleanup tools',
           'Serial profile rotation',
@@ -287,9 +287,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'Account recovery',
-        title: 'fragpunk UGC — fragpunk Account Recovery',
-        subtitle: 'Appeals for banned fragpunk accounts',
-        desc: 'Buy fragpunk UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
+        title: 'Dead by Daylight UGC — Dead by Daylight Account Recovery',
+        subtitle: 'Appeals for banned Dead by Daylight accounts',
+        desc: 'Buy Dead by Daylight UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
         features: [
           'Custom appeal workflows',
           'Dispute automation',
@@ -336,9 +336,9 @@ export const en: Translations = {
   },
   blog: {
     eyebrow: 'Blog',
-    title: 'fragpunk Gameplay Guides',
-    subtitle: 'Combat, traversal, squad tactics, loadout builds, settings, and product updates for fragpunk players.',
-    latestTitle: 'FragPunk field guides',
+    title: 'Dead by Daylight Gameplay Guides',
+    subtitle: 'Combat, traversal, squad tactics, loadout builds, settings, and product updates for Dead by Daylight players.',
+    latestTitle: 'Dead by Daylight field guides',
     latestSubtitle: 'Learn Runner roles, weapon choices, inventory planning, and routes to extraction.',
     filterAll: 'All articles',
     sortLabel: 'Sort by',
@@ -352,28 +352,28 @@ export const en: Translations = {
     items: [
       {
         tag: 'Guides',
-        title: 'fragpunk console codes vs live-match loaders',
+        title: 'Dead by Daylight console codes vs live-match loaders',
         slug: 'cheat-codes',
         image: '/images/blog/cheat-codes.png',
-        desc: 'Learn the difference between host controls, normal game settings and separate third-party software for fragpunk matches.',
+        desc: 'Learn the difference between host controls, normal game settings and separate third-party software for Dead by Daylight matches.',
         date: 'Aug 20, 2026',
         readTime: '10 min read',
       },
       {
         tag: 'Guides',
-        title: 'From practice commands to live fragpunk ESP & script',
+        title: 'From practice commands to live Dead by Daylight ESP & script',
         slug: 'console-tips',
         image: '/images/blog/console-tips.png',
-        desc: 'Moving from practice lobbies to community servers? Review the current feature list and status before using any optional tools in a live FragPunk match.',
+        desc: 'Moving from practice lobbies to community servers? Review the current feature list and status before using any optional tools in a live Dead by Daylight match.',
         date: 'Aug 19, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Setup',
-        title: 'How to get fragpunk cheats working after checkout',
+        title: 'How to get Dead by Daylight cheats working after checkout',
         slug: 'use-codes',
         image: '/images/blog/use-codes.png',
-        desc: 'Bought fragpunk software? Review the delivery steps, supported PC setup and compatibility checks before launching it.',
+        desc: 'Bought Dead by Daylight software? Review the delivery steps, supported PC setup and compatibility checks before launching it.',
         date: 'Aug 18, 2026',
         readTime: '7 min read',
       },
@@ -388,7 +388,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Private loader vs debug commands on live fragpunk servers',
+        title: 'Private loader vs debug commands on live Dead by Daylight servers',
         slug: 'console-cmds',
         image: '/images/blog/console-cmds.png',
         desc: 'Private match admin tools do not work on servers you do not own. Why buyers choose a private loader with ESP and script—tiers, checkout and portal access.',
@@ -397,16 +397,16 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'FragPunk Runner Guide: Abilities and Roles',
+        title: 'Dead by Daylight Survivor Teamwork Guide',
         slug: 'runner-roles',
         image: '/images/blog/lite-vs-pro.png',
-        desc: 'Learn how Runner Shell abilities work, how crews can divide roles, and how to build a setup around your next run.',
+        desc: 'Learn simple ways survivors can share information, coordinate rescues, and work together on objectives.',
         date: 'Aug 16, 2026',
         readTime: '8 min read',
       },
       {
         tag: 'Setup',
-        title: 'fragpunk Pro scripts and strike timing control macros explained',
+        title: 'Dead by Daylight Pro scripts and strike timing control macros explained',
         slug: 'script',
         image: '/images/blog/combat assist.png',
         desc: 'What aim assist, target priority, and timing profiles do on Pro, and how to tune them without obvious snap aim on live servers.',
@@ -415,7 +415,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'fragpunk Lite ESP and radar setup after purchase',
+        title: 'Dead by Daylight Lite ESP and radar setup after purchase',
         slug: 'esp',
         image: '/images/blog/esp.png',
         desc: 'Review setup steps, product compatibility and the difference between Lite awareness and Pro aim options.',
@@ -424,7 +424,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'FragPunk FOV and ESP settings',
+        title: 'Dead by Daylight FOV and ESP settings',
         slug: 'fov',
         image: '/images/blog/fov.png',
         desc: 'FOV widening ships on Lite and stays on Pro. How much to push the slider before public server fights start to look unnatural.',
@@ -433,10 +433,10 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Buy fragpunk Loadout preview / Unlock All utility',
+        title: 'Buy Dead by Daylight Loadout preview / Unlock All utility',
         slug: 'skins',
         image: '/images/blog/skins.png',
-        desc: 'Buy fragpunk Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
+        desc: 'Buy Dead by Daylight Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
         date: 'Aug 14, 2026',
         readTime: '6 min read',
       },
@@ -445,16 +445,16 @@ export const en: Translations = {
         title: 'Security patch day checklist before checkout',
         slug: 'security-patch',
         image: '/images/blog/security-patch.png',
-        desc: 'fragpunk or anti-cheat patch just dropped? Check status page, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
+        desc: 'Dead by Daylight or anti-cheat patch just dropped? Check status page, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
         date: 'Aug 13, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy fragpunk HWID Spoofer after a ban',
+        title: 'Buy Dead by Daylight HWID Spoofer after a ban',
         slug: 'hwid',
         image: '/images/blog/hwid.png',
-        desc: 'Hardware flagged after a anti-cheat ban? Buy fragpunk HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buyfragpunkcheats.com.',
+        desc: 'Hardware flagged after a anti-cheat ban? Buy Dead by Daylight HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at cheatsdbd.org.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -481,22 +481,22 @@ export const en: Translations = {
         title: 'Security errors vs buying UGC recovery / HWID help',
         slug: 'security-error',
         image: '/images/blog/external.png',
-        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to fragpunk cheats.',
+        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Dead by Daylight cheats.',
         date: 'Aug 11, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy external fragpunk cheats: safer loader delivery',
+        title: 'Buy external Dead by Daylight cheats: safer loader delivery',
         slug: 'external',
         image: '/images/blog/external.png',
-        desc: 'Why buyers choose external fragpunk cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
+        desc: 'Why buyers choose external Dead by Daylight cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
         date: 'Aug 11, 2026',
         readTime: '7 min read',
       },
       {
         tag: 'Setup',
-        title: 'Buy stream-proof fragpunk cheats for creators',
+        title: 'Buy stream-proof Dead by Daylight cheats for creators',
         slug: 'stream-proof',
         image: '/images/blog/stream-proof.png',
         desc: 'Test OBS and Discord capture before you go live. Test stream-proof settings with your recording setup before going live.',
@@ -509,7 +509,7 @@ export const en: Translations = {
     eyebrow: 'The full toolkit',
     title: 'What you actually get',
     subtitle:
-      'fragpunk features for Windows PC. Keep the overlay readable and confirm current compatibility before use.',
+      'Dead by Daylight features for Windows PC. Keep the overlay readable and confirm current compatibility before use.',
     categories: [
       {
         id: 'gameplay',
@@ -541,7 +541,7 @@ export const en: Translations = {
         id: 'spoofers',
         title: 'Spoofers & recovery',
         features: [
-          { title: 'HWID spoofer', desc: 'Hardware ID rotation after an anti-cheat flag—available through the fragpunk checkout.' },
+          { title: 'HWID spoofer', desc: 'Hardware ID rotation after an anti-cheat flag—available through the Dead by Daylight checkout.' },
           { title: 'UGC appeals', desc: 'Structured appeal workflows when you need documentation, not magic unbans.' },
         ],
       },
@@ -578,7 +578,7 @@ export const en: Translations = {
         num: '01',
         phase: 'Before purchase',
         title: 'Check anti-cheat status',
-        desc: 'Read the live banner on buyfragpunkcheats.com before you buy or launch.',
+        desc: 'Read the live banner on cheatsdbd.org before you buy or launch.',
       },
       {
         num: '02',
@@ -602,7 +602,7 @@ export const en: Translations = {
   },
   fieldNotes: {
     eyebrow: 'Field notes',
-    title: 'Built for how fragpunk plays.',
+    title: 'Built for how Dead by Daylight plays.',
     items: [
       { num: '01', title: 'Patch-day ready', desc: 'Patch notes hit Support and the portal before the official blog—check before you queue for a session.' },
       { num: '02', title: 'Conservative defaults', desc: 'Start with safe smoothing and ESP ranges, then tune up—not the other way around.' },
@@ -611,7 +611,7 @@ export const en: Translations = {
   },
   support: {
     eyebrow: 'Support',
-    title: 'fragpunk cheats support',
+    title: 'Dead by Daylight cheats support',
     subtitle: 'Loader, HWID, checkout and account help.',
     channels: [
       {
@@ -626,7 +626,7 @@ export const en: Translations = {
         title: 'Products',
         desc: 'Compare utilities, features, and checkout paths before you buy.',
         linkLabel: 'View products',
-        href: '/products/fragpunk-cheats/',
+        href: '/products/dbd-cheats/',
       },
       {
         icon: 'messageCircle',
@@ -650,7 +650,7 @@ export const en: Translations = {
           num: '01',
           icon: 'target',
           title: 'Pick your plan',
-          desc: 'Open a product on the hub, check status page and feature lists, and choose Lite, Pro, or a utility that fits how you play fragpunk.',
+          desc: 'Open a product on the hub, check status page and feature lists, and choose Lite, Pro, or a utility that fits how you play Dead by Daylight.',
         },
         {
           num: '02',
@@ -665,10 +665,10 @@ export const en: Translations = {
           desc: 'After payment confirms, your buyer portal unlocks the loader, setup guide, and configs. Bookmark the order confirmation link.',
         },
       ],
-      chooseTitle: 'How to choose a fragpunk cheat',
+      chooseTitle: 'How to choose a Dead by Daylight cheat',
       chooseParagraphs: [
-        'Compare tiers on the <a href="/products/fragpunk-cheats/">products hub</a> and open the product pages for screenshots, system requirements, and feature lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
-        'Check <a href="/status/">status page</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after fragpunk or anti-cheat patches.',
+        'Compare tiers on the <a href="/products/dbd-cheats/">products hub</a> and open the product pages for screenshots, system requirements, and feature lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
+        'Check <a href="/status/">status page</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after Dead by Daylight or anti-cheat patches.',
         'This support page covers loader delivery and tickets; <a href="/terms/">Terms of Sale</a> explain refunds and license rules. Read the <a href="/blog/buy-guide/">buying guide</a> if your preferred plan shows offline while a new build is in progress.',
       ],
     },
@@ -683,9 +683,9 @@ export const en: Translations = {
           num: '01',
           label: 'Before you open a ticket',
           steps: [
-            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a fragpunk update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a Dead by Daylight update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), fragpunk build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), Dead by Daylight build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
@@ -693,9 +693,9 @@ export const en: Translations = {
           num: '02',
           label: 'Loader and in-game issues',
           steps: [
-            'Start the loader before fragpunk, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
+            'Start the loader before Dead by Daylight, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
             'If anti-cheat shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aim or ESP questions, tell support your fragpunk version, Windows setup and the mode you play. No setting guarantees account safety.',
+            'For aim or ESP questions, tell support your Dead by Daylight version, Windows setup and the mode you play. No setting guarantees account safety.',
           ],
         },
         {
@@ -715,7 +715,7 @@ export const en: Translations = {
           steps: [
             'Use the payment email that matches checkout—portal keys are tied to that address.',
             'If login fails, say whether you completed payment, which product slug you bought, and any SmartScreen or antivirus blockers.',
-            'For wrong tier purchased, name the product you bought before asking about a swap. See the <a href="/products/fragpunk-cheats/">products hub</a> first.',
+            'For wrong tier purchased, name the product you bought before asking about a swap. See the <a href="/products/dbd-cheats/">products hub</a> first.',
           ],
         },
         {
@@ -743,22 +743,22 @@ export const en: Translations = {
   },
   faq: {
     eyebrow: 'FAQ',
-    title: 'fragpunk cheats FAQ: checkout, tiers, and ban risk',
+    title: 'Dead by Daylight cheats FAQ: checkout, tiers, and ban risk',
     subtitle: 'Tiers, loader delivery, Windows reqs, and what can get you banned. Short answers, no fluff.',
     items: [
       {
         num: '01',
-        q: 'Where do I check if fragpunk cheats are online?',
-        a: 'The status page banner is on buyfragpunkcheats.com and in the status channel. Always check after a season patch, patch or anti-cheat update.',
+        q: 'Where do I check if Dead by Daylight cheats are online?',
+        a: 'The status page banner is on cheatsdbd.org and in the status channel. Always check after a season patch, patch or anti-cheat update.',
       },
       {
         num: '02',
         q: 'What happens after I buy?',
-        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching fragpunk.',
+        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Dead by Daylight.',
       },
       {
         num: '03',
-        q: 'Can I get banned using third-party fragpunk cheats?',
+        q: 'Can I get banned using third-party Dead by Daylight cheats?',
         a: 'Yes—any modification carries risk. anti-cheat (anti-cheat), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
       },
       {
@@ -774,17 +774,17 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at buyfragpunkcheats.com/products/fragpunk-cheats with feature lists and checkout via our partner.',
+        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at cheatsdbd.org/products/dbd-cheats with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'fragpunk tools for PC: shooting, map awareness, loadout builds, and settings. Check status before checkout at buyfragpunkcheats.com',
+    tagline: 'Dead by Daylight tools for PC: shooting, map awareness, loadout builds, and settings. Check status before checkout at cheatsdbd.org',
     explore: 'Shop',
     exploreLinks: [
       { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
-      { href: '/products/fragpunk-cheats/pro/', label: 'Buy the Pro fragpunk cheats', ariaLabel: 'Pro tools' },
-      { href: '/products/fragpunk-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
+      { href: '/products/dbd-cheats/pro/', label: 'Buy the Pro Dead by Daylight cheats', ariaLabel: 'Pro tools' },
+      { href: '/products/dbd-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
       { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
       { href: '/blog/', label: 'Buy guides & tier tips', ariaLabel: 'Blog' },
       { href: '/faq/', label: 'Pre-purchase FAQ', ariaLabel: 'FAQ' },
@@ -799,13 +799,13 @@ export const en: Translations = {
     about: {
       title: 'About Our Cheats Store',
       description:
-        'Meet the team behind buyfragpunkcheats.com: FragPunk PC products and utilities, with honest guides and support after checkout.',
+        'Meet the team behind cheatsdbd.org: Dead by Daylight PC products and utilities, with honest guides and support after checkout.',
       sections: [
         {
           heading: 'ESP, maps & aim assist',
           paragraphs: [
-            'fragpunk cheats (buyfragpunkcheats.com) is a buyer-focused storefront for fragpunk tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
-            'We are not affiliated with the fragpunk developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
+            'Dead by Daylight cheats (cheatsdbd.org) is a buyer-focused storefront for Dead by Daylight tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'We are not affiliated with the Dead by Daylight developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
           ],
         },
         {
@@ -825,7 +825,7 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'How we update after fragpunk patches',
+          heading: 'How we update after Dead by Daylight patches',
           paragraphs: [
             'season patch days and anti-cheat updates can disable modules until a new build ships. We post status on the homepage banner and in status channel when builds are online, testing, or offline.',
             'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch day checklist on the blog before you rejoin invasion or community servers.',
@@ -835,23 +835,23 @@ export const en: Translations = {
         {
           heading: 'Proof and self-serve answers',
           paragraphs: [
-            'The FAQ answers feature differences, ban risk, Windows/fragpunk requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
+            'The FAQ answers feature differences, ban risk, Windows/dbd requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
             'Product pages include gameplay screenshots updated for current seasons. Reviews are labeled by product (Pro, HWID Spoofer, UGC, Loadout preview) so you can read feedback relevant to your purchase.',
           ],
         },
         {
           heading: 'Support',
           paragraphs: [
-            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, fragpunk session type, and a screenshot of any error text.',
-            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On fragpunk patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
+            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, Dead by Daylight session type, and a screenshot of any error text.',
+            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On Dead by Daylight patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
             'For billing or refund policy questions, read the Terms of Sale first—then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).',
           ],
         },
         {
           heading: 'Checkout partner & independence',
           paragraphs: [
-            'Payments and card processing run on our checkout partner’s domain—you leave buyfragpunkcheats.com during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
-            'fragpunk cheats is not affiliated with fragpunk developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
+            'Payments and card processing run on our checkout partner’s domain—you leave cheatsdbd.org during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'Dead by Daylight cheats is not affiliated with Dead by Daylight developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
           ],
         },
       ],
@@ -859,28 +859,28 @@ export const en: Translations = {
     brand: {
       title: 'Brand kit & link to us',
       description:
-        'Official buyfragpunkcheats.com name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+        'Official cheatsdbd.org name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
       sections: [
         {
           heading: 'Site identity',
           paragraphs: [
-            'Brand name: fragpunk cheats (storefront on buyfragpunkcheats.com). Canonical URL: https://buyfragpunkcheats.com/ — always use HTTPS and the pack host (no www).',
-            'One-line description: fragpunk PC cheats with Lite ESP/radar and Pro script modules, status page after patches, and setup guides before checkout.',
-            'Primary pillar guides to cite: /blog/compare-fragpunk-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (anti-cheat risk), /faq/ (pre-purchase answers).',
+            'Brand name: Dead by Daylight cheats (storefront on cheatsdbd.org). Canonical URL: https://cheatsdbd.org/ — always use HTTPS and the pack host (no www).',
+            'One-line description: Dead by Daylight PC cheats with Lite ESP/radar and Pro script modules, status page after patches, and setup guides before checkout.',
+            'Primary pillar guides to cite: /blog/compare-dbd-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (anti-cheat risk), /faq/ (pre-purchase answers).',
           ],
         },
         {
           heading: 'Preferred anchor text',
           paragraphs: [
-            'Use natural anchors: “fragpunk cheats”, “buyfragpunkcheats.com”, “FragPunk setup guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official fragpunk” or “undetected forever”.',
-            'When linking to a product, point to /products/fragpunk-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
+            'Use natural anchors: “Dead by Daylight cheats”, “cheatsdbd.org”, “Dead by Daylight setup guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official Dead by Daylight” or “undetected forever”.',
+            'When linking to a product, point to /products/dbd-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
           ],
         },
         {
           heading: 'Logo assets',
           paragraphs: [
             'SVG mark: /logo.svg · PNG icons: /favicon-192.png, /apple-touch-icon.png. Hotlinking is allowed; do not modify colors or stretch aspect ratio.',
-            'For dark backgrounds, use the default logo. Attribute as “fragpunk cheats (buyfragpunkcheats.com)” when the logo appears in a review, comparison table, or partner page.',
+            'For dark backgrounds, use the default logo. Attribute as “Dead by Daylight cheats (cheatsdbd.org)” when the logo appears in a review, comparison table, or partner page.',
           ],
         },
         {
@@ -893,7 +893,7 @@ export const en: Translations = {
         {
           heading: 'Partnership contact',
           paragraphs: [
-            'Review copies, comparison listings, and affiliate requests: email support@buyfragpunkcheats.com with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'Review copies, comparison listings, and affiliate requests: email support@cheatsdbd.org with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
             'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
           ],
         },
@@ -902,12 +902,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for buyfragpunkcheats.com: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for cheatsdbd.org: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers buyfragpunkcheats.com—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers cheatsdbd.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -916,7 +916,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your fragpunk account password on buyfragpunkcheats.com. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your Dead by Daylight account password on cheatsdbd.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -937,7 +937,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on buyfragpunkcheats.com for retargeting across unrelated websites.',
+            'We do not use advertising cookies on cheatsdbd.org for retargeting across unrelated websites.',
           ],
         },
         {
@@ -950,7 +950,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'buyfragpunkcheats.com is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+            'cheatsdbd.org is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -964,40 +964,40 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about buyfragpunkcheats.com or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about cheatsdbd.org or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'buyfragpunkcheats.com is not directed at children under 13, and we do not knowingly collect personal information from children. fragpunk is rated for mature audiences; purchasers must comply with fragpunk account and local age rules.',
+            'cheatsdbd.org is not directed at children under 13, and we do not knowingly collect personal information from children. Dead by Daylight is rated for mature audiences; purchasers must comply with Dead by Daylight account and local age rules.',
           ],
         },
       ],
     },
     terms: {
-      title: 'fragpunk cheats Terms of Sale',
+      title: 'Dead by Daylight cheats Terms of Sale',
       description:
-        'Rules for purchasing fragpunk cheat licenses on buyfragpunkcheats.com—delivery, personal use, refunds, ban risk and acceptable product use.',
+        'Rules for purchasing Dead by Daylight cheat licenses on cheatsdbd.org—delivery, personal use, refunds, ban risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using buyfragpunkcheats.com or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using cheatsdbd.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
           heading: 'What you purchase',
           paragraphs: [
-            'We sell access to fragpunk combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the fragpunk on Windows.',
-            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when fragpunk or anti-cheat updates.',
+            'We sell access to Dead by Daylight combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the Dead by Daylight on Windows.',
+            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when Dead by Daylight or anti-cheat updates.',
           ],
         },
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. buyfragpunkcheats.com does not process or store payment card numbers.',
-            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching fragpunk.',
+            'Payment and license delivery run on external checkout pages. cheatsdbd.org does not process or store payment card numbers.',
+            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching Dead by Daylight.',
           ],
         },
         {
@@ -1010,14 +1010,14 @@ export const en: Translations = {
           heading: 'Refunds and purchases',
           paragraphs: [
             'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, anti-cheat or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
-            'If the product does not work as described on a supported setup—fragpunk on Windows 10/11, current loader from the portal, and the status page banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, fragpunk build, and screenshots or exact error text from the loader.',
+            'If the product does not work as described on a supported setup—Dead by Daylight on Windows 10/11, current loader from the portal, and the status page banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, Dead by Daylight build, and screenshots or exact error text from the loader.',
             'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
           ],
         },
         {
           heading: 'Availability and risk',
           paragraphs: [
-            'Third-party tools for fragpunk can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
+            'Third-party tools for Dead by Daylight can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
             'Check the homepage status banner before every session. Do not join servers while modules are offline or misaligned after a patch.',
           ],
         },
@@ -1036,31 +1036,31 @@ export const en: Translations = {
       ],
     },
     support: {
-      title: 'fragpunk cheats live support',
+      title: 'Dead by Daylight cheats live support',
       description:
-        'Get live support for fragpunk loader errors, HWID Spoofer setup and checkout questions at buyfragpunkcheats.com.',
+        'Get live support for Dead by Daylight loader errors, HWID Spoofer setup and checkout questions at cheatsdbd.org.',
       sections: [
         {
           heading: 'Before you open a ticket',
           paragraphs: [
-            'Check the status page banner on the homepage and in the status channel—especially after a fragpunk update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the status page banner on the homepage and in the status channel—especially after a Dead by Daylight update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), fragpunk build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), Dead by Daylight build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
           heading: 'Loader and in-game issues',
           paragraphs: [
-            'Start the loader before fragpunk, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
+            'Start the loader before Dead by Daylight, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
             'If anti-cheat (anti-cheat) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aim or ESP questions, tell support your fragpunk version, Windows setup and the mode you play. No setting guarantees account safety.',
+            'For aim or ESP questions, tell support your Dead by Daylight version, Windows setup and the mode you play. No setting guarantees account safety.',
           ],
         },
         {
           heading: 'HWID Spoofer and utilities',
           paragraphs: [
-            'HWID tickets: note whether you are on a fresh fragpunk account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching fragpunk.',
-            'UGC tickets: describe ban type (fragpunk account, anti-cheat (anti-cheat), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
+            'HWID tickets: note whether you are on a fresh Dead by Daylight account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching Dead by Daylight.',
+            'UGC tickets: describe ban type (Dead by Daylight account, anti-cheat (anti-cheat), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
             'Loadout preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
           ],
         },
@@ -1083,7 +1083,7 @@ export const en: Translations = {
           heading: 'What to expect from support',
           paragraphs: [
             'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
-            'We do not provide ban guarantees, server unbans, or instructions to evade fragpunk rules. We help with loader delivery, setup, and product behavior described on buyfragpunkcheats.com.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade Dead by Daylight rules. We help with loader delivery, setup, and product behavior described on cheatsdbd.org.',
           ],
         },
       ],
@@ -1093,9 +1093,9 @@ export const en: Translations = {
     skipLink: 'Skip to main content',
     browseCheats: 'Get access',
     browseCheatsMobile: 'Get access',
-    homeAria: 'fragpunk cheats home',
-    checkoutAria: 'Get access to fragpunk cheats',
-    discordAria: 'Join fragpunk cheats community',
+    homeAria: 'Dead by Daylight cheats home',
+    checkoutAria: 'Get access to Dead by Daylight cheats',
+    discordAria: 'Join Dead by Daylight cheats community',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     themeLight: 'Switch to light mode',

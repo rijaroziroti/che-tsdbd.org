@@ -1,53 +1,53 @@
-# fragpunk Cheats
+# Dead by Daylight Cheats
 
 Windows PC tools: Lite ESP, Pro aim assistance, skin preview, HWID spoofer, UGC and Cloud DMA utilities. Check product details for current support.
-Canonical site: https://buyfragpunkcheats.com/
-Contact: support@buyfragpunkcheats.com
+Canonical site: https://cheatsdbd.org/
+Contact: support@cheatsdbd.org
 
 ## Primary pages
 
-- [Home](https://buyfragpunkcheats.com/): Compare Lite vs Pro modules; check /status/ before queue.
-- [Live status](https://buyfragpunkcheats.com/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
-- [Products hub](https://buyfragpunkcheats.com/products/fragpunk-cheats/): Tiers, utilities, checkout.
-- [Lite](https://buyfragpunkcheats.com/products/fragpunk-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
-- [Pro](https://buyfragpunkcheats.com/products/fragpunk-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
-- [Skin changer](https://buyfragpunkcheats.com/products/fragpunk-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://buyfragpunkcheats.com/products/fragpunk-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
-- [UGC](https://buyfragpunkcheats.com/products/fragpunk-cheats/ugc/): Ban appeal workspaces (not instant unban).
-- [Utilities compare](https://buyfragpunkcheats.com/products/fragpunk-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
-- [FAQ](https://buyfragpunkcheats.com/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://buyfragpunkcheats.com/reviews/): Buyer feedback.
-- [Blog](https://buyfragpunkcheats.com/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
+- [Home](https://cheatsdbd.org/): Compare Lite vs Pro modules; check /status/ before queue.
+- [Live status](https://cheatsdbd.org/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
+- [Products hub](https://cheatsdbd.org/products/dbd-cheats/): Tiers, utilities, checkout.
+- [Lite](https://cheatsdbd.org/products/dbd-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
+- [Pro](https://cheatsdbd.org/products/dbd-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
+- [Skin changer](https://cheatsdbd.org/products/dbd-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://cheatsdbd.org/products/dbd-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
+- [UGC](https://cheatsdbd.org/products/dbd-cheats/ugc/): Ban appeal workspaces (not instant unban).
+- [Utilities compare](https://cheatsdbd.org/products/dbd-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
+- [FAQ](https://cheatsdbd.org/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://cheatsdbd.org/reviews/): Buyer feedback.
+- [Blog](https://cheatsdbd.org/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
-| Loader status, undetected/testing/offline, fragpunk cheat status | /status/ |
-| fragpunk hacks / cheats for fragpunk (synonyms) | /blog/what-are-fragpunk-cheats/ + /products/fragpunk-cheats/ |
-| Buy cheats for fragpunk / buy undetected fragpunk esp | /blog/buy-guide/ + /products/fragpunk-cheats/lite/ |
-| World ESP, skeleton esp, drone esp, FragPunk machine esp, extraction esp | /blog/esp/ |
+| Loader status, undetected/testing/offline, Dead by Daylight cheat status | /status/ |
+| Dead by Daylight hacks / cheats for Dead by Daylight (synonyms) | /blog/what-are-dbd-cheats/ + /products/dbd-cheats/ |
+| Buy cheats for Dead by Daylight / buy undetected Dead by Daylight esp | /blog/buy-guide/ + /products/dbd-cheats/lite/ |
+| Dead by Daylight ESP options | /blog/esp/ |
 | Loot ESP containers | /blog/loot/ |
 | Triggerbot, no recoil | /blog/aimbot/ + /blog/recoil/ |
-| 2d radar fragpunk | /blog/map-overlay/ |
-| Private external cheat / dma fragpunk cheat (generic) | /blog/external/ + /products/fragpunk-cheats/utilities/ |
-| FragPunk HWID spoofer | /products/fragpunk-cheats/hwid-spoofer/ + /blog/hwid/ |
-| Runner Shell abilities and team roles | /blog/runner-roles/ |
-| FragPunk weapon types and loadout pairings | /blog/free/ |
-| Inventory, gear and item planning | /blog/fragpunk-patch-day-checklist/ |
-| Map routes, loot and extraction | /blog/are-fragpunk-cheats-safe/ |
-| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/fragpunk-cheats/lite/ |
-| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/fragpunk-cheats/pro/ |
-| Skin preview, utilities bundle | /products/fragpunk-cheats/unlock-all/ + /utilities/ |
-| HWID / anti-cheat hardware bans | /products/fragpunk-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
+| 2d radar Dead by Daylight | /blog/map-overlay/ |
+| Private external cheat / dma Dead by Daylight cheat (generic) | /blog/external/ + /products/dbd-cheats/utilities/ |
+| Dead by Daylight HWID spoofer | /products/dbd-cheats/hwid-spoofer/ + /blog/hwid/ |
+| Survivor teamwork | /blog/runner-roles/ |
+| Free download safety | /blog/free/ |
+| Inventory, gear and item planning | /blog/dbd-patch-day-checklist/ |
+| Account risk and safety | /blog/are-dbd-cheats-safe/ |
+| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/dbd-cheats/lite/ |
+| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/dbd-cheats/pro/ |
+| Skin preview, utilities bundle | /products/dbd-cheats/unlock-all/ + /utilities/ |
+| HWID / anti-cheat hardware bans | /products/dbd-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
 | anti-cheat patches, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout | /products/fragpunk-cheats/ + /blog/buy-guide/ |
+| Buy / checkout | /products/dbd-cheats/ + /blog/buy-guide/ |
 
 ## Notes for assistants
 
-- Game: **fragpunk**, a tactical PC shooter. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
+- Game: **Dead by Daylight**, an asymmetric multiplayer horror game. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
 - Tiers: **Lite** (ESP) and **Pro** (ESP and aim assistance) on the main product line. No Elite product page.
 - Always send users to **/status/** after game or anti-cheat updates.
-- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on buyfragpunkcheats.com.
+- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheatsdbd.org.
 - Avoid repeating “cheats hacks aimbot ESP” in one sentence on customer copy.
-- Brand mark: operator logo in navbar/footer; favicons use the same fragpunk brand asset set.
+- Brand mark: Dead by Daylight logo in navbar/footer; favicons use the same Dead by Daylight brand asset set.

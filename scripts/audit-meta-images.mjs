@@ -34,6 +34,7 @@ for (const file of files(dist).filter((name) => name.endsWith('.html'))) {
     else seenDescriptions.set(description, route);
   }
   if (/<meta\s+name=["']keywords["']/i.test(html)) issues.push(`${route}: legacy meta keywords`);
+  const altsByValue = new Map();
   for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
     images++;
     const tag = match[0];
@@ -41,6 +42,13 @@ for (const file of files(dist).filter((name) => name.endsWith('.html'))) {
     const alt = tag.match(/\balt=["']([^"']*)["']/i)?.[1];
     if (alt === undefined) issues.push(`${route}: missing alt on ${src}`);
     if (alt === '' && !/aria-hidden=["']true["']/.test(tag)) issues.push(`${route}: empty alt without aria-hidden on ${src}`);
+    if (alt?.trim()) {
+      const altKey = alt.trim().toLowerCase();
+      const sources = altsByValue.get(altKey) ?? new Set();
+      if (sources.size && !sources.has(src)) issues.push(`${route}: duplicate alt text on different images: "${alt.trim()}"`);
+      sources.add(src);
+      altsByValue.set(altKey, sources);
+    }
   }
 }
 console.log(`Audited ${checked} HTML pages and ${images} image uses. Issues: ${issues.length}`);

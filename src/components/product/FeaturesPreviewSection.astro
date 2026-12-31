@@ -1,0 +1,40 @@
+---
+const previews = [
+  {
+    image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/986c4da2-dda6-40d4-9002-5802ae47beb5/1793624419760-amndef-zadeyo-deadbydaylight-1-survivor.webp',
+    alt: 'Dead by Daylight survivor gameplay preview',
+    label: 'Survivor',
+  },
+  {
+    image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620119928-5argeb-levo-deadbydaylight-2-aimbot.webp',
+    alt: 'Dead by Daylight aimbot gameplay preview',
+    label: 'Aimbot',
+  },
+  {
+    image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620118581-tkkd4o-levo-deadbydaylight-1-visuals.webp',
+    alt: 'Dead by Daylight visuals gameplay preview',
+    label: 'Visuals',
+  },
+];
+---
+
+<section class="my-10 rounded-2xl border border-border/70 bg-card/60 p-4 shadow-sm sm:p-5" aria-labelledby="features-preview-title">
+  <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
+    <div>
+      <h2 id="features-preview-title" class="text-xl font-bold tracking-tight sm:text-2xl">Features preview</h2>
+      <p class="mt-1 text-sm text-muted-foreground">A quick look at the in-game overlays and HUD.</p>
+    </div>
+    <a href="/features/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:text-primary/80">
+      Explore all features <span aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+    {previews.map((preview) => (
+      <a href="/features/" class="group relative block overflow-hidden rounded-xl border border-border/60 bg-muted/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label={`Explore all features: ${preview.label}`}>
+        <img src={preview.image} alt={preview.alt} width="640" height="400" loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+        <span class="absolute bottom-2 left-2 rounded-md border border-white/15 bg-black/75 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">{preview.label}</span>
+      </a>
+    ))}
+  </div>
+</section>

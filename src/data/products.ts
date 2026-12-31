@@ -61,22 +61,22 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "fragpunk-anti-cheat-undetected",
+    "dbd-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/fragpunk-cheats/";
+const productBase = "/products/dbd-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on buyfragpunkcheats.com and Discord #status before purchase, especially after a fragpunk patch or client update.",
+    desc: "Check the status line on cheatsdbd.org and Discord #status before purchase, especially after a Dead by Daylight patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro fragpunk cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro Dead by Daylight cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
@@ -86,22 +86,22 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "04",
     title: "Follow guided setup",
-    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each fragpunk update before using third-party software.",
+    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each Dead by Daylight update before using third-party software.",
   },
 ];
 function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "fragpunk and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
+  "Dead by Daylight and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
 const sharedLimitations =
-  "Third-party software can violate Steam and fragpunk rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
+  "Third-party software can violate Steam and Dead by Daylight rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "fragpunk on Steam for Windows PC with current updates installed." },
+  { icon: "reqSteam", text: "Dead by Daylight on Steam for Windows PC with current updates installed." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,78 +112,78 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets fragpunk published hardware requirements.",
+    text: "A system that meets Dead by Daylight published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
 const galleryRaw = {
-  gpMapHack: {
+  dbdRadar: {
     src: gameplayImages.mapOverlayIcon.src,
     alt: gameplayImages.mapOverlayIcon.alt,
     caption: gameplayImages.mapOverlayIcon.caption,
     captionDesc: gameplayImages.mapOverlayIcon.captionDesc,
   },
-  gpScripts: {
+  dbdAimSettings: {
     src: gameplayImages.aimbotFov.src,
     alt: gameplayImages.aimbotFov.alt,
     caption: gameplayImages.aimbotFov.caption,
     captionDesc: gameplayImages.aimbotFov.captionDesc,
   },
-  gpZoomHack: {
+  dbdEspOverlay: {
     src: gameplayImages.espMapOverlay.src,
     alt: gameplayImages.espMapOverlay.alt,
     caption: gameplayImages.espMapOverlay.caption,
     captionDesc: gameplayImages.espMapOverlay.captionDesc,
   },
-  gpSkinChanger: {
-    src: gameplayImages.vehicleEsp.src,
-    alt: gameplayImages.vehicleEsp.alt,
-    caption: gameplayImages.vehicleEsp.caption,
-    captionDesc: gameplayImages.vehicleEsp.captionDesc,
+  dbdSkinPreview: {
+    src: gameplayImages.skinPreview.src,
+    alt: gameplayImages.skinPreview.alt,
+    caption: gameplayImages.skinPreview.caption,
+    captionDesc: gameplayImages.skinPreview.captionDesc,
   },
-  gpAutoKill: {
+  dbdPlayerAwareness: {
     src: gameplayImages.combatOverlay.src,
     alt: gameplayImages.combatOverlay.alt,
     caption: gameplayImages.combatOverlay.caption,
     captionDesc: gameplayImages.combatOverlay.captionDesc,
   },
-  gpFarmBot: {
-    src: gameplayImages.airEsp.src,
-    alt: gameplayImages.airEsp.alt,
-    caption: gameplayImages.airEsp.caption,
-    captionDesc: gameplayImages.airEsp.captionDesc,
+  dbdAimAssist: {
+    src: gameplayImages.aimAssist.src,
+    alt: gameplayImages.aimAssist.alt,
+    caption: gameplayImages.aimAssist.caption,
+    captionDesc: gameplayImages.aimAssist.captionDesc,
   },
-  gpPlayerEsp: {
-    src: gameplayImages.hackResults.src,
-    alt: gameplayImages.hackResults.alt,
-    caption: gameplayImages.hackResults.caption,
-    captionDesc: gameplayImages.hackResults.captionDesc,
+  dbdPlayerEsp: {
+    src: gameplayImages.espOverview.src,
+    alt: gameplayImages.espOverview.alt,
+    caption: gameplayImages.espOverview.caption,
+    captionDesc: gameplayImages.espOverview.captionDesc,
   },
-  gpGroundEsp: {
-    src: gameplayImages.groundEsp.src,
-    alt: gameplayImages.groundEsp.alt,
-    caption: gameplayImages.groundEsp.caption,
-    captionDesc: gameplayImages.groundEsp.captionDesc,
+  dbdHudOverlay: {
+    src: gameplayImages.playerEsp.src,
+    alt: gameplayImages.playerEsp.alt,
+    caption: gameplayImages.playerEsp.caption,
+    captionDesc: gameplayImages.playerEsp.captionDesc,
   },
-  gpMenuVisuals: {
+  dbdMenuVisuals: {
     src: gameplayImages.menuVisuals.src,
     alt: gameplayImages.menuVisuals.alt,
     caption: gameplayImages.menuVisuals.caption,
     captionDesc: gameplayImages.menuVisuals.captionDesc,
   },
-  gpMenuWorld: {
+  dbdMenuAwareness: {
     src: gameplayImages.menuWorld.src,
     alt: gameplayImages.menuWorld.alt,
     caption: gameplayImages.menuWorld.caption,
     captionDesc: gameplayImages.menuWorld.captionDesc,
   },
-  gpmenuAimbot: {
+  dbdMenuAim: {
     src: gameplayImages.menuAimbot.src,
     alt: gameplayImages.menuAimbot.alt,
     caption: gameplayImages.menuAimbot.caption,
     captionDesc: gameplayImages.menuAimbot.captionDesc,
   },
-  gpMenuMisc: {
+  dbdMenuUtilities: {
     src: gameplayImages.menuMisc.src,
     alt: gameplayImages.menuMisc.alt,
     caption: gameplayImages.menuMisc.caption,
@@ -206,13 +206,13 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "fragpunk";
+  return segment || "Dead by Daylight";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "fragpunk Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
+      text: "Dead by Daylight Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
@@ -223,7 +223,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   pro: [
     {
       type: "p",
-      text: "fragpunk Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
+      text: "Dead by Daylight Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
@@ -234,7 +234,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   elite: [
     {
       type: "p",
-      text: "fragpunk Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "Dead by Daylight Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
@@ -286,7 +286,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/fragpunk-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/dbd-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -303,7 +303,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for fragpunk team review. Pair with [HWID Spoofer](/products/fragpunk-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Dead by Daylight team review. Pair with [HWID Spoofer](/products/dbd-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -332,7 +332,7 @@ const productContent: Record<
   >
 > = {
   lite: {
-    images: slide("gpMenuVisuals", "gpPlayerEsp", "gpMapHack", "gpMenuWorld"),
+    images: slide("dbdMenuVisuals", "dbdPlayerEsp", "dbdRadar", "dbdMenuAwareness"),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
     systemRequirements: wtSystemRequirements,
@@ -353,15 +353,15 @@ const productContent: Record<
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear fragpunk awareness workflow",
+      title: "Built around a clear Dead by Daylight awareness workflow",
       paragraphs: [
-        "fragpunk Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
+        "Dead by Daylight Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
         "Use the product details and support channel to check current compatibility, delivery and settings. No overlay eliminates account or detection risk.",
       ],
     },
   },
   pro: {
-    images: slide("gpmenuAimbot", "gpScripts", "gpAutoKill", "gpPlayerEsp"),
+    images: slide("dbdMenuAim", "dbdAimSettings", "dbdPlayerAwareness", "dbdPlayerEsp"),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
     systemRequirements: wtSystemRequirements,
@@ -383,20 +383,20 @@ const productContent: Record<
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear fragpunk match workflow",
+      title: "Built around a clear Dead by Daylight match workflow",
       paragraphs: [
-        "fragpunk Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
+        "Dead by Daylight Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
         "Save a baseline configuration and verify compatibility after updates. The availability of any module can change, and no setting removes account risk.",
       ],
     },
   },
   elite: {
     images: slide(
-      "gpAutoKill",
-      "gpFarmBot",
-      "gpMenuVisuals",
-      "gpmenuAimbot",
-      "gpMenuMisc",
+      "dbdPlayerAwareness",
+      "dbdAimAssist",
+      "dbdMenuVisuals",
+      "dbdMenuAim",
+      "dbdMenuUtilities",
     ),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
@@ -420,17 +420,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full fragpunk operator workflow",
+      title: "Built around a full Dead by Daylight operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on buyfragpunkcheats.com before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on cheatsdbd.org before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
-    images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
+    images: slide("dbdMenuVisuals", "dbdHudOverlay", "dbdMenuUtilities"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching fragpunk.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Dead by Daylight.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +444,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching fragpunk after spoofing.",
+        text: "Follow the portal setup guide before launching Dead by Daylight after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,13 +466,13 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This fragpunk HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buyfragpunkcheats.com before joining a match.",
+        "This Dead by Daylight HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from cheatsdbd.org before joining a match.",
       ],
     },
   },
   ugc: {
-    images: slide("gpMenuVisuals", "gpPlayerEsp", "gpGroundEsp"),
+    images: slide("dbdMenuVisuals", "dbdPlayerEsp", "dbdHudOverlay"),
     goodToKnow:
       "Gather order email, platform account details and restriction screenshots before opening a ticket. UGC structures appeals, it does not bypass platform review.",
     limitations:
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on buyfragpunkcheats.com.",
+        text: "Order email used at checkout on cheatsdbd.org.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,13 +505,13 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our fragpunk account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our Dead by Daylight account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
   },
   "unlock-all": {
-    images: slide("gpSkinChanger", "gpMenuVisuals", "gpPlayerEsp"),
+    images: slide("dbdSkinPreview", "dbdMenuVisuals", "dbdPlayerEsp"),
     goodToKnow:
       "Unlock All previews skins locally on your client. Other players in the match see your real inventory, not preview skins.",
     limitations:
@@ -531,13 +531,13 @@ const productContent: Record<
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in fragpunk, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Dead by Daylight, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
       ],
     },
   },
   'cloud-dma': {
-    images: slide('gpMenuVisuals', 'gpGroundEsp', 'gpScripts'),
+    images: slide('dbdMenuVisuals', 'dbdHudOverlay', 'dbdAimSettings'),
     goodToKnow:
       'Cloud DMA is a separate two-PC setup from Lite and Pro. Confirm hardware compatibility in Discord before checkout.',
     limitations:
@@ -552,7 +552,7 @@ const productContent: Record<
     overview: {
       title: 'DMA path for advanced setups',
       paragraphs: [
-        'Cloud DMA targets buyers who already run a two-PC cheat stack for fragpunk. It is sold separately from external Lite and Pro loaders on buyfragpunkcheats.com.',
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for Dead by Daylight. It is sold separately from external Lite and Pro loaders on cheatsdbd.org.',
         'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },
@@ -563,7 +563,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "fragpunk Lite" : "fragpunk Pro";
+      cheat.name === "Lite" ? "Dead by Daylight Lite" : "Dead by Daylight Pro";
     return {
       slug,
       kind: "tier",
@@ -654,7 +654,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("fragpunk"),
+    buyUrl: checkoutPath("dbd"),
     buyLabel: "Get access",
   },
   {
@@ -663,7 +663,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("fragpunk"),
+    buyUrl: checkoutPath("dbd"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -701,7 +701,7 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with fragpunk tools.",
+    desc: "Cloud DMA add-on for players who want external hardware routing with Dead by Daylight tools.",
     href: `${productBase}cloud-dma/`,
     buyUrl: checkoutPath("cloudDma"),
     buyLabel: "Get Cloud DMA",
@@ -727,21 +727,21 @@ export function getCheatPage(slug: string) {
 export function getAllCheatSlugs() {
   return cheatPages.map((p) => p.slug);
 }
-const cheatsHubSlides = slide("gpMenuVisuals", "gpScripts", "gpAutoKill");
+const cheatsHubSlides = slide("dbdMenuVisuals", "dbdAimSettings", "dbdPlayerAwareness");
 export const heroSlides = slide(
-  "gpMenuVisuals",
-  "gpmenuAimbot",
-  "gpScripts",
-  "gpAutoKill",
-  "gpPlayerEsp",
-  "gpFarmBot",
-  "gpSkinChanger",
+  "dbdMenuVisuals",
+  "dbdMenuAim",
+  "dbdAimSettings",
+  "dbdPlayerAwareness",
+  "dbdPlayerEsp",
+  "dbdAimAssist",
+  "dbdSkinPreview",
 );
 export const productHub = {
   path: productBase,
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Compare fragpunk Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
-  buyUrl: checkoutPath("fragpunk"),
+    "Compare Dead by Daylight Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
+  buyUrl: checkoutPath("dbd"),
 };

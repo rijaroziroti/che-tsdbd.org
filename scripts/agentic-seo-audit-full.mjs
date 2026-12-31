@@ -82,8 +82,8 @@ types.includes('WebSite') && types.includes('Organization')
   ? pass('robots-ai', 'robots.txt AI + /go/ rules')
   : fail('robots-ai', 'robots.txt AI + /go/ rules');
 
-llms.includes('buyfragpunkcheats.com') &&
-!/(?:buyfragpunkcheats.com\.com|cheat-fragpunk\.net|buyfragpunkcheats\.net|buyfragpunkcheats\.com)\b/.test(llms)
+llms.includes('cheatsdbd.org') &&
+!/(?:cheatsdbd.org\.com|cheat-dbd\.net|buydbdcheats\.net|buydbdcheats\.com)\b/.test(llms)
   ? pass('llms', 'llms.txt canonical domain')
   : fail('llms', 'llms.txt canonical domain');
 
@@ -94,7 +94,7 @@ llms.includes('buyfragpunkcheats.com') &&
 !home.includes('name="keywords"') ? pass('no-kw', 'No meta keywords') : fail('no-kw', 'Meta keywords present');
 
 // Product sample schema
-const lite = readHtml('products/fragpunk-cheats/lite/index.html');
+const lite = readHtml('products/dbd-cheats/lite/index.html');
 jsonLdTypes(lite).some((t) => t === 'Product' || t === 'SoftwareApplication')
   ? pass('schema-product', 'Product schema on Lite page')
   : fail('schema-product', 'Product schema on Lite page', jsonLdTypes(lite).join(', '));
@@ -132,7 +132,7 @@ const fullReport = [
   '',
   `## SEO Health Score: **${healthScore}/100** (automated subset)`,
   '',
-  'Business type detected: **E-commerce / software utilities** (fragpunk cheats SaaS-style catalog).',
+  'Business type detected: **E-commerce / software utilities** (dbd cheats SaaS-style catalog).',
   '',
   '### Issue register',
   '',

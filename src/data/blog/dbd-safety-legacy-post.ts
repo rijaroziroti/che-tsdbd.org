@@ -1,14 +1,14 @@
 import type { BlogPostFull } from './types';
 
-export const arefragpunkCheatsSafePost: BlogPostFull = {
+export const aredbdCheatsSafePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Are fragpunk Cheats Safe? Honest Ban Risk Before You Buy',
-  slug: 'are-fragpunk-cheats-safe',
+  title: 'Are Dead by Daylight Cheats Safe? Honest Ban Risk Before You Buy',
+  slug: 'are-dbd-cheats-safe',
   featured: true,
-  seoTitle: 'Are fragpunk Cheats Safe? | Ban Risk and Responsible Use',
-  image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/fragpunk/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1798569516133-lulm2z-fragpunk-img-3.webp',
-  imageAlt: 'fragpunk hunt with ESP overlays on PC',
-  desc: 'What safe means on buyfragpunkcheats.com: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
+  seoTitle: 'Are Dead by Daylight Cheats Safe? | Ban Risk and Responsible Use',
+  image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1798715305192-aaghoy-dbd-img-5.webp',
+  imageAlt: 'Dead by Daylight hunt with ESP overlays on PC',
+  desc: 'What safe means on cheatsdbd.org: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
   date: 'Dec 12, 2026',
   readTime: '7 min read',
   author: 'Editorial team',
@@ -29,11 +29,11 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
   body: [
     {
       type: 'p',
-      text: 'If you are comparing fragpunk cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
+      text: 'If you are comparing Dead by Daylight cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
     },
     {
       type: 'p',
-      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/fragpunk-cheats/) when you are fine with how we ship and update builds.',
+      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/dbd-cheats/) when you are fine with how we ship and update builds.',
     },
     {
       type: 'h2',
@@ -41,7 +41,7 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Safety on buyfragpunkcheats.com is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after fragpunk Steam updates. It is not a promise that anti-cheat will never react.',
+      text: 'Safety on cheatsdbd.org is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after Dead by Daylight Steam updates. It is not a promise that anti-cheat will never react.',
     },
     {
       type: 'ul',
@@ -54,7 +54,7 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-fragpunk-cheats/). Helpful context, not immunity from platform rules.',
+      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-dbd-cheats/). Helpful context, not immunity from platform rules.',
     },
     {
       type: 'h2',
@@ -66,7 +66,7 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Module lists live on [product details](/products/fragpunk-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
+      text: 'Module lists live on [product details](/products/dbd-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
     },
     {
       type: 'h2',
@@ -83,14 +83,14 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Separate license from the main cheat. Checkout on the [HWID product page](/products/fragpunk-cheats/hwid-spoofer/).',
+        'Separate license from the main cheat. Checkout on the [HWID product page](/products/dbd-cheats/hwid-spoofer/).',
         'Follow the guide step by step. Do not stack random cleaners from unknown sites.',
         'We do not guarantee unbans or that past sanctions disappear.',
       ],
     },
     {
       type: 'p',
-      text: 'Appeal organization is [UGC](/products/fragpunk-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
+      text: 'Appeal organization is [UGC](/products/dbd-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
     },
     {
       type: 'h2',
@@ -118,7 +118,7 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When fragpunk patches, expect Updating until a compatible build returns Online.',
+      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When Dead by Daylight patches, expect Updating until a compatible build returns Online.',
     },
     {
       type: 'ul',
@@ -131,17 +131,17 @@ export const arefragpunkCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'We support Windows 10 and 11 with fragpunk on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
+      text: 'We support Windows 10 and 11 with Dead by Daylight on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
     },
     {
       type: 'cta',
       title: 'Ready when support confirms availability',
       text: 'Compare modules on the products hub. Checkout when you accept the risk and support confirms availability.',
-      href: '/products/fragpunk-cheats/',
+      href: '/products/dbd-cheats/',
     },
     {
       type: 'p',
-      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/fragpunk-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
+      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/dbd-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
     },
   ],
 };

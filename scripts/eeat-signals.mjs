@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const source = process.argv[2] ?? 'https://buyfragpunkcheats.com/about/';
+const source = process.argv[2] ?? 'https://cheatsdbd.org/about/';
 let html;
 
 if (fs.existsSync(source)) {
@@ -26,7 +26,7 @@ const signals = [
   { id: 'contact-email', ok: /mailto:|support@/i.test(html) },
   {
     id: 'author-or-org',
-    ok: /Jamie Cole|Riley Nguyen|Alex Mercer|fragpunk Cheats Editorial|@type":"Person"|@type":"Organization"/i.test(
+    ok: /Jamie Cole|Riley Nguyen|Alex Mercer|dbd Cheats Editorial|@type":"Person"|@type":"Organization"/i.test(
       html,
     ),
   },

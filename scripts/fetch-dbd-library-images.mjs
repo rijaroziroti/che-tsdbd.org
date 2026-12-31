@@ -1,6 +1,6 @@
 /**
- * Fetch fragpunk Supabase library images:
- * - Hero masters (homepage carousel): fragpunk library — refresh when FORCE_WF_HERO_FETCH=1.
+ * Fetch dbd Supabase library images:
+ * - Hero masters (homepage carousel): dbd library — refresh when FORCE_WF_HERO_FETCH=1.
  * - Blog / product galleries: same library — refresh when FORCE_WF_BLOG_FETCH=1.
  */
 import fs from 'node:fs';
@@ -11,50 +11,50 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const blogDir = path.join(root, 'public', 'images', 'blog');
 const widths = [320, 400, 512, 640, 960];
 
-const fragpunk_BASE =
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/fragpunk';
+const dbd_BASE =
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd';
 
 const MASTERS = {
-  tutorial: `${fragpunk_BASE}/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794008121990-ksd4fl-arctic-cheats-how-to-setup-fragpunk-cheats-full-tutorial-ajh5udvmfaa-873x491-.webp`,
-  arcS1: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866406963-t4fhr9-arcane-FragPunk-s1.webp`,
-  arcS2: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866391955-mn4li4-arcane-FragPunk-s2.webp`,
-  arcS3: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866372473-d20cm3-arcane-FragPunk-s3.webp`,
-  arcS4: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866348754-97lv7p-arcane-FragPunk-s4.webp`,
+  tutorial: `${dbd_BASE}/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794008121990-ksd4fl-arctic-cheats-how-to-setup-dbd-cheats-full-tutorial-ajh5udvmfaa-873x491-.webp`,
+  captureOne: `${dbd_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866406963-t4fhr9-arcane-dbd-s1.webp`,
+  captureTwo: `${dbd_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866391955-mn4li4-arcane-dbd-s2.webp`,
+  captureThree: `${dbd_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866372473-d20cm3-arcane-dbd-s3.webp`,
+  captureFour: `${dbd_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866348754-97lv7p-arcane-dbd-s4.webp`,
 };
 
 const HERO_FETCH_ALT = {
-  tutorial: 'fragpunk cheat setup tutorial screenshot on PC',
-  arcS1: 'fragpunk in-raid ESP capture one',
-  arcS2: 'fragpunk in-raid ESP capture two',
-  arcS3: 'fragpunk in-raid ESP capture three',
-  arcS4: 'fragpunk in-raid ESP capture four',
+  tutorial: 'dbd cheat setup tutorial screenshot on PC',
+  captureOne: 'Dead by Daylight trial screenshot with player overlay',
+  captureTwo: 'Dead by Daylight player awareness screenshot',
+  captureThree: 'Dead by Daylight HUD and marker screenshot',
+  captureFour: 'Dead by Daylight product settings screenshot',
 };
 
 /** Homepage hero carousel */
 const HERO_FETCH = [
-  { id: 'fragpunk-hero-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
-  { id: 'fragpunk-hero-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'fragpunk-hero-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'fragpunk-hero-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'fragpunk-hero-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
+  { id: 'dbd-hero-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
+  { id: 'dbd-hero-2', url: MASTERS.captureOne, alt: HERO_FETCH_ALT.captureOne },
+  { id: 'dbd-hero-3', url: MASTERS.captureTwo, alt: HERO_FETCH_ALT.captureTwo },
+  { id: 'dbd-hero-4', url: MASTERS.captureThree, alt: HERO_FETCH_ALT.captureThree },
+  { id: 'dbd-hero-5', url: MASTERS.captureFour, alt: HERO_FETCH_ALT.captureFour },
 ];
 
 /** Blogs, product slides — reuse hero masters */
 const BLOG_FETCH = [
-  { id: 'fragpunk-shot-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
-  { id: 'fragpunk-shot-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'fragpunk-shot-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'fragpunk-shot-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'fragpunk-shot-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
-  { id: 'fragpunk-shot-6', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'fragpunk-shot-7', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
+  { id: 'dbd-shot-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
+  { id: 'dbd-shot-2', url: MASTERS.captureOne, alt: HERO_FETCH_ALT.captureOne },
+  { id: 'dbd-shot-3', url: MASTERS.captureTwo, alt: HERO_FETCH_ALT.captureTwo },
+  { id: 'dbd-shot-4', url: MASTERS.captureThree, alt: HERO_FETCH_ALT.captureThree },
+  { id: 'dbd-shot-5', url: MASTERS.captureFour, alt: HERO_FETCH_ALT.captureFour },
+  { id: 'dbd-shot-6', url: MASTERS.captureThree, alt: HERO_FETCH_ALT.captureThree },
+  { id: 'dbd-shot-7', url: MASTERS.captureTwo, alt: HERO_FETCH_ALT.captureTwo },
 ];
 
-/** Products hub in-raid flip cards */
+/** Product hub feature cards */
 const GALLERY_FETCH = [
-  { id: 'fragpunk-gallery-1', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'fragpunk-gallery-2', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'fragpunk-gallery-3', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
+  { id: 'dbd-gallery-1', url: MASTERS.captureOne, alt: HERO_FETCH_ALT.captureOne },
+  { id: 'dbd-gallery-2', url: MASTERS.captureTwo, alt: HERO_FETCH_ALT.captureTwo },
+  { id: 'dbd-gallery-3', url: MASTERS.captureThree, alt: HERO_FETCH_ALT.captureThree },
 ];
 
 fs.mkdirSync(blogDir, { recursive: true });
@@ -143,7 +143,7 @@ let pruned = 0;
 for (const name of fs.readdirSync(blogDir)) {
   if (!/\.webp$/i.test(name)) continue;
   if (keep.has(name)) continue;
-  if (!name.startsWith('fragpunk-')) continue;
+  if (!name.startsWith('dbd-')) continue;
   fs.unlinkSync(path.join(blogDir, name));
   pruned++;
 }

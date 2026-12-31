@@ -7,7 +7,7 @@ import path from 'node:path';
 import { BLOG_SUPPORT_OF } from './seo-support-config.mjs';
 
 const dist = path.resolve('dist');
-const SITE = 'https://buyfragpunkcheats.com';
+const SITE = 'https://cheatsdbd.org';
 
 function pick(html, re) {
   const m = html.match(re);

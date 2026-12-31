@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const ORIGIN = 'https://buyfragpunkcheats.com';
+const ORIGIN = 'https://cheatsdbd.org';
 
 const checks = [];
 
@@ -56,7 +56,7 @@ function loadSitemapPageUrls() {
     for (const m of raw.matchAll(/<loc>([^<]+)<\/loc>/g)) {
       try {
         const u = new URL(m[1]);
-        if (u.hostname === 'buyfragpunkcheats.com') urls.add(u.pathname);
+        if (u.hostname === 'cheatsdbd.org') urls.add(u.pathname);
       } catch {
         /* skip */
       }
@@ -80,9 +80,9 @@ const robotsPath = path.join(dist, 'robots.txt');
 if (!fs.existsSync(robotsPath)) fail('robots', 'robots.txt published');
 else {
   const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (!/Sitemap:\s*https:\/\/buyfragpunkcheats\.com\/sitemap-index\.xml/i.test(robots)) {
-    fail('robots', 'Sitemap URL uses https://buyfragpunkcheats.com', 'Wrong or missing Sitemap line');
-  } else pass('robots', 'Sitemap directive (HTTPS .com)');
+  if (!/Sitemap:\s*https:\/\/cheatsdbd\.org\/sitemap-index\.xml/i.test(robots)) {
+    fail('robots', 'Sitemap URL uses https://cheatsdbd.org', 'Wrong or missing Sitemap line');
+  } else pass('robots', 'Sitemap directive (HTTPS .org)');
   if (!/Disallow:\s*\/go\//i.test(robots)) fail('robots', 'Disallow /go/ for checkout hops');
   else pass('robots', 'Checkout /go/ disallowed');
   const defaultAgent = robots.split(/User-agent:\s*/i)[1]?.split(/User-agent:/i)[0] ?? '';
@@ -119,18 +119,15 @@ for (const file of htmlFiles) {
   const robots = metaContent(html, 'robots');
   const noindex = /noindex/i.test(robots);
   const canonical = linkHref(html, 'canonical');
-  const hrefEn = linkHref(html, 'alternate') || '';
-  const hreflangEn =
-    (html.match(/hreflang=["']en["'][^>]+href=["']([^"']+)["']/i) ||
-      html.match(/href=["']([^"']+)["'][^>]+hreflang=["']en["']/i))?.[1] ?? '';
-  const hreflangXd =
-    (html.match(/hreflang=["']x-default["'][^>]+href=["']([^"']+)["']/i) ||
-      html.match(/href=["']([^"']+)["'][^>]+hreflang=["']x-default["']/i))?.[1] ?? '';
+  const hreflangLinks = [...html.matchAll(/<link\b[^>]*\bhreflang=["']([^"']+)["'][^>]*>/gi)].map((match) => ({
+    lang: match[1].toLowerCase(),
+    href: match[0].match(/\bhref=["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g, '&') ?? '',
+  }));
 
   if (canonical.startsWith('http://')) httpCanonical.push(pathname);
-  if (canonical.includes('buyfragpunkcheats.com') && canonical.startsWith('https://')) {
+  if (canonical.includes('cheatsdbd.org') && canonical.startsWith('https://')) {
     /* ok */
-  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://buyfragpunkcheats.com')) {
+  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://cheatsdbd.org')) {
     if (isGo) {
       /* external checkout canonical expected */
     } else if (noindex && pathname === '/blog/elite/') {
@@ -161,11 +158,17 @@ for (const file of htmlFiles) {
     canonicalIssues.push(`${pathname}: thin mirror should canonicalize to primary guide`);
   }
 
-  if (canonical && hreflangEn && hreflangEn.replace(/&amp;/g, '&') !== canonical.replace(/&amp;/g, '&')) {
-    hreflangIssues.push(`${pathname}: hreflang en ≠ canonical`);
-  }
-  if (canonical && hreflangXd && hreflangXd.replace(/&amp;/g, '&') !== canonical.replace(/&amp;/g, '&')) {
-    hreflangIssues.push(`${pathname}: hreflang x-default ≠ canonical`);
+  if (noindex || isGo || is404) {
+    if (hreflangLinks.length) hreflangIssues.push(`${pathname}: noindex/redirect page has hreflang tags`);
+  } else {
+    const counts = new Map();
+    for (const link of hreflangLinks) {
+      counts.set(link.lang, (counts.get(link.lang) ?? 0) + 1);
+      if (link.href !== canonical) hreflangIssues.push(`${pathname}: hreflang ${link.lang} does not match canonical`);
+    }
+    if (counts.get('en') !== 1 || counts.get('x-default') !== 1 || hreflangLinks.length !== 2) {
+      hreflangIssues.push(`${pathname}: expected one en and one x-default hreflang`);
+    }
   }
 
   if (metaContent(html, 'keywords') && noindex) {
@@ -181,7 +184,7 @@ for (const file of htmlFiles) {
   }
   for (const block of ldScripts) {
     const json = block.replace(/<script[^>]*>/i, '').replace(/<\/script>/i, '');
-    if (json.includes('http://buyfragpunkcheats')) httpUrls++;
+    if (json.includes('http://buydbdcheats')) httpUrls++;
     try {
       const data = JSON.parse(json);
       if (!data['@context']?.includes('schema.org')) {
