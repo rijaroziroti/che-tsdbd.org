@@ -1,22 +1,18 @@
 /** Checkout destinations keyed by internal product id (affiliate go links). */
-const dbdCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fdbd&sf=zadeyo';
-const ugcCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo';
-const cloudDmaCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
-const skinChangerCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
-const hwidSpooferCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
+const oncehumanCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fonce-human&sf=zadeyo';
 
 export const CHECKOUT_URLS = {
-  dbd: dbdCheckout,
-  cloudDma: cloudDmaCheckout,
-  skinChanger: skinChangerCheckout,
-  hwidSpoofer: hwidSpooferCheckout,
-  ugc: ugcCheckout,
+  oncehuman: oncehumanCheckout,
+  cloudDma: oncehumanCheckout,
+  skinChanger: oncehumanCheckout,
+  hwidSpoofer: oncehumanCheckout,
+  ugc: oncehumanCheckout,
 };
 
 /** Checkout paths → external product URLs (Node serve, CF _redirects, Astro middleware). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/dbd', CHECKOUT_URLS.dbd],
-  ['/go/dbd/', CHECKOUT_URLS.dbd],
+  ['/go/oncehuman', CHECKOUT_URLS.oncehuman],
+  ['/go/oncehuman/', CHECKOUT_URLS.oncehuman],
   ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
   ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
   ['/go/skin-changer', CHECKOUT_URLS.skinChanger],

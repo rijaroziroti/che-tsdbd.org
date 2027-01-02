@@ -1,6 +1,6 @@
-# Deploy dbd (Cloudflare Worker)
+# Deploy oncehuman (Cloudflare Worker)
 
-The Astro static build in `dist/` is served by `src/worker.ts` on the account's `workers.dev` URL and at **https://cheatsdbd.org** when the zone is connected.
+The Astro static build in `dist/` is served by `src/worker.ts` on the account's `workers.dev` URL and at **https://cheatsoncehuman.org** when the zone is connected.
 
 ## Build & deploy
 
@@ -17,7 +17,7 @@ In **Cloudflare → Workers & Pages → your Worker → Settings**:
 | Variable | Type | Value |
 |----------|------|--------|
 | `INDEXNOW_KEY` | Secret | Random hex (optional; enables IndexNow on build) |
-| `INDEXNOW_HOST` | Plain | `cheatsdbd.org` (default in `wrangler.toml`) |
+| `INDEXNOW_HOST` | Plain | `cheatsoncehuman.org` (default in `wrangler.toml`) |
 
 Keep the GitHub repository variable `PRODUCTION_DOMAIN_READY` unset until the custom domain is live if you want IndexNow and live-domain audits deferred during preview-only deploys. When the domain is live, set it to `true` and provide `INDEXNOW_KEY` if wanted.
 
@@ -26,5 +26,5 @@ Keep the GitHub repository variable `PRODUCTION_DOMAIN_READY` unset until the cu
 - `wrangler.toml` may enable `workers_dev = true` without custom-domain routes during setup.
 - The preview URL has the form `https://<worker-name>.<account-subdomain>.workers.dev`.
 - Optionally set the GitHub repository variable `WORKERS_PREVIEW_URL` for automated preview smoke tests.
-- HTML canonical URLs, sitemap entries, and status-page canonicals use `https://cheatsdbd.org`.
+- HTML canonical URLs, sitemap entries, and status-page canonicals use `https://cheatsoncehuman.org`.
 - Page redirects live in `public/_redirects`.

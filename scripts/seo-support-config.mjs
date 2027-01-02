@@ -4,12 +4,12 @@
  */
 export const BLOG_SUPPORT_CANONICAL = [
   { slug: 'elite', canonical: '/blog/features/' },
-  { slug: 'buy-dbd-combat-assist-ranked', canonical: '/blog/buy-guide/' },
-  { slug: 'undetected-dbd-cheats', canonical: '/blog/are-dbd-cheats-safe/' },
-  { slug: 'dbd-combat-assist-silent-magic-bullet', canonical: '/blog/recoil/' },
-  { slug: 'dbd-resources-aim', canonical: '/blog/recoil/' },
-  { slug: 'dbd-esp-ESP', canonical: '/blog/esp/' },
-  { slug: 'dbd-anti-cheat-undetected', canonical: '/blog/are-dbd-cheats-safe/' },
+  { slug: 'buy-oncehuman-combat-assist-ranked', canonical: '/blog/buy-guide/' },
+  { slug: 'undetected-oncehuman-cheats', canonical: '/blog/once-human-guide-features-settings-overview/' },
+  { slug: 'oncehuman-combat-assist-silent-magic-bullet', canonical: '/blog/recoil/' },
+  { slug: 'oncehuman-resources-aim', canonical: '/blog/recoil/' },
+  { slug: 'oncehuman-esp-ESP', canonical: '/blog/esp/' },
+  { slug: 'oncehuman-anti-cheat-undetected', canonical: '/blog/once-human-guide-features-settings-overview/' },
   { slug: 'roles', canonical: '/blog/runner-roles/' },
   { slug: 'vehicles', canonical: '/blog/map-overlay/' },
   { slug: 'cameras', canonical: '/blog/fov/' },

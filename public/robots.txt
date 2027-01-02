@@ -31,7 +31,7 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://cheatsdbd.org/sitemap-index.xml
+Sitemap: https://cheatsoncehuman.org/sitemap-index.xml
 
-# LLM site map: https://cheatsdbd.org/llms.txt
-# RSS: https://cheatsdbd.org/rss.xml
+# LLM site map: https://cheatsoncehuman.org/llms.txt
+# RSS: https://cheatsoncehuman.org/rss.xml

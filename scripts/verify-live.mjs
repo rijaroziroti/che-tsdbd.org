@@ -2,15 +2,15 @@
  * Smoke-test production URLs (HTTP status + redirect loop guard).
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
-const base = (process.argv[2] ?? 'https://cheatsdbd.org').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://cheatsoncehuman.org').replace(/\/$/, '');
 const expectedCanonicalOrigin = new URL(base).hostname.endsWith('.workers.dev')
-  ? 'https://cheatsdbd.org'
+  ? 'https://cheatsoncehuman.org'
   : new URL(base).origin;
-const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/dbd-cheats/'];
+const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/oncehuman-cheats/'];
 const fetchOpts = {
   redirect: 'follow',
   headers: {
-    'User-Agent': 'buydbdcheats-verify-live/1.0',
+    'User-Agent': 'buyoncehumancheats-verify-live/1.0',
     Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   },
   signal: AbortSignal.timeout(25_000),

@@ -8,30 +8,30 @@ export interface GameplayImage {
   captionDesc: string;
 }
 
-function fromMedia(asset: MediaAsset): GameplayImage {
+function fromMedia(asset: MediaAsset, alt = asset.alt): GameplayImage {
   return {
     id: asset.id,
     src: asset.src,
-    alt: asset.alt,
+    alt,
     caption: asset.caption,
     captionDesc: asset.captionDesc,
   };
 }
 
-/** Product galleries — Supabase Dead by Daylight shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase Once Human shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('dbd-trial-5')),
-  skinPreview: fromMedia(blogMediaById('dbd-trial-4')),
-  combatOverlay: fromMedia(blogMediaById('dbd-trial-2')),
-  aimbotFov: fromMedia(blogMediaById('dbd-trial-6')),
-  aimAssist: fromMedia(blogMediaById('dbd-trial-1')),
-  playerEsp: fromMedia(blogMediaById('dbd-trial-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('dbd-trial-7')),
-  espOverview: fromMedia(blogMediaById('dbd-trial-2')),
-  menuVisuals: fromMedia(blogMediaById('dbd-trial-3')),
-  menuWorld: fromMedia(blogMediaById('dbd-trial-5')),
-  menuAimbot: fromMedia(blogMediaById('dbd-trial-6')),
-  menuMisc: fromMedia(blogMediaById('dbd-trial-1')),
+  espMapOverlay: fromMedia(blogMediaById('oncehuman-session-5')),
+  skinPreview: fromMedia(blogMediaById('oncehuman-session-4')),
+  combatOverlay: fromMedia(blogMediaById('oncehuman-session-2'), 'Once Human combat overlay product screenshot'),
+  aimbotFov: fromMedia(blogMediaById('oncehuman-session-6'), 'Once Human FOV and aim settings screenshot'),
+  aimAssist: fromMedia(blogMediaById('oncehuman-session-1')),
+  playerEsp: fromMedia(blogMediaById('oncehuman-session-3'), 'Once Human player ESP screenshot with on-screen markers'),
+  mapOverlayIcon: fromMedia(blogMediaById('oncehuman-session-7')),
+  espOverview: fromMedia(blogMediaById('oncehuman-session-2'), 'Once Human ESP overview product screenshot'),
+  menuVisuals: fromMedia(blogMediaById('oncehuman-session-3'), 'Once Human visual menu settings screenshot'),
+  menuWorld: fromMedia(blogMediaById('oncehuman-session-5')),
+  menuAimbot: fromMedia(blogMediaById('oncehuman-session-6'), 'Once Human aimbot settings menu screenshot'),
+  menuMisc: fromMedia(blogMediaById('oncehuman-session-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

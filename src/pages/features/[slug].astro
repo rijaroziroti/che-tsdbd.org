@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { featurePages, getFeaturePage } from '../../data/features';
+import { featurePages, featureSettingHelp, getFeaturePage } from '../../data/features';
 import { fitMetaDescription, fitMetaTitle } from '../../config/seo';
 import { breadcrumbSchema, webPageSchema } from '../../utils/schema';
 
@@ -16,7 +16,7 @@ const title = fitMetaTitle(feature.metaTitle, '');
 const description = fitMetaDescription(feature.metaDescription, 150);
 const breadcrumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Products', path: '/products/dbd-cheats/' },
+  { name: 'Products', path: '/products/oncehuman-cheats/' },
   { name: 'Features', path: '/features/' },
   { name: feature.label, path: `/features/${feature.slug}/` },
 ];
@@ -44,7 +44,7 @@ const breadcrumbs = [
       {feature.screenshots.map((screenshot) => (
         <figure class="overflow-hidden rounded-2xl border border-border/70 bg-card/60">
           <img src={screenshot.src} alt={screenshot.alt} width="640" height="400" loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover" />
-          <figcaption class="px-4 py-2.5 text-xs text-muted-foreground">Existing product screenshot</figcaption>
+          <figcaption class="px-4 py-2.5 text-xs text-muted-foreground">{screenshot.alt}</figcaption>
         </figure>
       ))}
     </div>
@@ -59,22 +59,20 @@ const breadcrumbs = [
       </section>
 
       <section class="rounded-2xl border border-border/70 bg-card/60 p-5 sm:p-6" aria-labelledby="feature-settings-title">
-        <h2 id="feature-settings-title" class="text-xl font-bold">Published options and settings</h2>
-        <ul class="mt-3 space-y-2 text-sm text-muted-foreground">
-          {feature.settings.map((setting) => <li class="flex gap-2"><span class="text-primary" aria-hidden="true">•</span><span>{setting}</span></li>)}
+        <h2 id="feature-settings-title" class="text-xl font-bold">What each menu option means</h2>
+        <ul class="mt-3 space-y-3 text-sm text-muted-foreground">
+          {feature.settings.map((setting, index) => (
+            <li class="flex gap-2">
+              <span class="text-primary" aria-hidden="true">•</span>
+              <span><strong class="text-foreground">{setting}:</strong> {featureSettingHelp[feature.slug]?.[index] ?? 'Check the current product listing for this option and its limits.'}</span>
+            </li>
+          ))}
         </ul>
       </section>
     </div>
 
-    <div class="mx-auto mt-7 flex max-w-5xl flex-wrap items-center justify-between gap-3 rounded-2xl border border-border/70 bg-card/60 p-4 sm:p-5">
-      <p class="text-sm text-muted-foreground">Check the current listing before choosing a plan.</p>
-      <a href={feature.productHref} class="inline-flex items-center rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90">
-        {feature.productLabel}
-      </a>
-    </div>
-
     <nav class="mx-auto mt-8 flex max-w-5xl flex-wrap gap-2" aria-label="Other feature pages">
-      {featurePages.filter((item) => item.slug !== feature.slug).map((item) => (
+      {featurePages.filter((item) => item.slug !== feature.slug && item.slug !== 'radar').map((item) => (
         <a href={`/features/${item.slug}/`} class="rounded-full border border-border px-3 py-1.5 text-xs font-medium text-muted-foreground hover:border-primary/60 hover:text-primary">
           {item.label}
         </a>

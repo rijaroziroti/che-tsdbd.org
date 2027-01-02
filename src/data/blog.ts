@@ -13,13 +13,15 @@ import { EDITORIAL_FINISHES } from './blog/editorialFinishes';
 import { DETAILED_GUIDES } from './blog/detailedGuides';
 import { KEYWORD_TOPIC_ADDITIONS } from './blog/keywordTopicAdditions';
 import { getEffectiveReadTime } from './blog/meta';
-import { dbdGuideFor } from './blog/dbdGuides';
+import { oncehumanGuideFor } from './blog/oncehumanGuides';
 import { replacementGuideFor, REPLACEMENT_GUIDE_SLUGS } from './blog/replacementGuidePosts';
-import { dbd_KEYWORD_INTENT_NOTES } from './blog/dbdKeywordIntentNotes';
+import { oncehuman_KEYWORD_INTENT_NOTES } from './blog/oncehumanKeywordIntentNotes';
 import { GUIDE_PRACTICE_NOTES, GUIDE_EXTRA_NOTES } from './blog/guidePracticeNotes';
+import { PLAIN_LONGFORM_ADDITIONS } from './blog/plainLongformAdditions';
 import type { BlogBlock } from './blog/types';
 
 const tierNames = /\b(?:lite|pro)\b/i;
+const longGuideTidyUp = new Set(['features', 'patch-day', 'buy-guide']);
 const tierCompareAdvice = [
   'Keep your match setup focused on one goal. Use a short warm-up, watch the same angle, and change one setting at a time so you can tell what actually helped.',
   'For a useful practice session, pick one weapon and one situation you see often. Repeat it for a few rounds, then note what felt clear and what needs work.',
@@ -92,22 +94,27 @@ function removeTierComparisons(post: (typeof rawBlogPosts)[number]): (typeof raw
 }
 
 function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPosts)[number] {
-  const replacementGuide = replacementGuideFor(post);
-  if (replacementGuide) return replacementGuide;
-  const dbdGuide = dbdGuideFor(post);
-  if (dbdGuide) return dbdGuide;
-  const image = resolveBlogGuideCover(post.slug, post.image);
-  const imageAlt = altForBlogCoverPath(image, post.title) || defaultBlogCoverAlt(post.title);
+  const base = replacementGuideFor(post) ?? oncehumanGuideFor(post) ?? post;
+  const image = resolveBlogGuideCover(base.slug, base.image);
+  const imageAlt = altForBlogCoverPath(image, base.title) || defaultBlogCoverAlt(base.title);
+  const trimRepeatedAdditions = longGuideTidyUp.has(base.slug);
   const body = [
-    ...post.body.filter((block) => block.type !== 'image'),
-    ...(ARTICLE_EXPANSIONS[post.slug] ?? []),
-    ...(EDITORIAL_ADDITIONS[post.slug]?.body ?? []),
-    ...(EDITORIAL_FINISHES[post.slug] ?? []),
-    ...(DETAILED_GUIDES[post.slug] ?? []),
-    ...(KEYWORD_TOPIC_ADDITIONS[post.slug] ?? []),
+    ...base.body.filter((block) => block.type !== 'image'),
+    ...(trimRepeatedAdditions ? [] : ARTICLE_EXPANSIONS[base.slug] ?? []),
+    ...(trimRepeatedAdditions ? [] : EDITORIAL_ADDITIONS[base.slug]?.body ?? []),
+    ...(trimRepeatedAdditions ? [] : EDITORIAL_FINISHES[base.slug] ?? []),
+    ...(base.slug === 'buy-guide'
+      ? (DETAILED_GUIDES[base.slug] ?? []).slice(0, 4)
+      : base.slug === 'features'
+        ? (DETAILED_GUIDES[base.slug] ?? []).slice(0, -2)
+        : base.slug === 'patch-day'
+          ? (DETAILED_GUIDES[base.slug] ?? []).slice(0, -4)
+        : DETAILED_GUIDES[base.slug] ?? []),
+    ...(KEYWORD_TOPIC_ADDITIONS[base.slug] ?? []),
+    ...(PLAIN_LONGFORM_ADDITIONS[base.slug] ?? []),
   ];
-  const faqs = [...(post.faqs ?? []), ...(EDITORIAL_ADDITIONS[post.slug]?.faqs ?? [])];
-  const enriched = { ...post, image, imageAlt, body, faqs };
+  const faqs = [...(base.faqs ?? []), ...(EDITORIAL_ADDITIONS[base.slug]?.faqs ?? [])];
+  const enriched = { ...base, image, imageAlt, body, faqs };
   const cleaned = removeTierComparisons(enriched);
   return { ...cleaned, readTime: getEffectiveReadTime(cleaned) };
 }
@@ -117,7 +124,7 @@ export const blogPosts = rawBlogPosts.map(enrichBlogPost).map(removeTierComparis
   if (REPLACEMENT_GUIDE_SLUGS.has(post.slug)) {
     return { ...post, readTime: getEffectiveReadTime(post) };
   }
-  const keywordNotes = dbd_KEYWORD_INTENT_NOTES[post.slug] ?? [];
+  const keywordNotes = oncehuman_KEYWORD_INTENT_NOTES[post.slug] ?? [];
   const note = GUIDE_PRACTICE_NOTES[post.slug];
   if (!note && keywordNotes.length === 0) {
     return { ...post, readTime: getEffectiveReadTime(post) };

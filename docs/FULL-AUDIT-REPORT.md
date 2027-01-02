@@ -1,12 +1,12 @@
 # FULL-AUDIT-REPORT (Agentic SEO Skill)
 
-Generated: 2026-12-24
+Generated: 2027-01-02
 
 Framework: [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill)
 
 ## SEO Health Score: **100/100** (automated subset)
 
-Business type detected: **E-commerce / software utilities** (dbd cheats SaaS-style catalog).
+Business type detected: **E-commerce / software utilities** (oncehuman cheats SaaS-style catalog).
 
 ### Issue register
 
@@ -16,8 +16,8 @@ Business type detected: **E-commerce / software utilities** (dbd cheats SaaS-sty
 | ✓ | Unique titles/descriptions | OK |
 | ✓ | Indexation matrix | OK |
 | ✓ | Sitemap + internal links | OK |
-| ✓ | Home title length (30–65) | 56 chars |
-| ✓ | Home meta description length | 146 chars |
+| ✓ | Home title length (30–65) | 48 chars |
+| ✓ | Home meta description length | 109 chars |
 | ✓ | Single H1 on homepage | OK |
 | ✓ | JSON-LD WebSite + Organization | OK |
 | ✓ | robots.txt AI + /go/ rules | OK |

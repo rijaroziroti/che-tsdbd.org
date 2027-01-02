@@ -1,5 +1,5 @@
 export declare const CHECKOUT_URLS: {
-  readonly dbd: string;
+  readonly oncehuman: string;
   readonly cloudDma: string;
   readonly skinChanger: string;
   readonly hwidSpoofer: string;

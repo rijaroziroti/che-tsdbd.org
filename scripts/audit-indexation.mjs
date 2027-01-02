@@ -8,7 +8,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 import { BLOG_REDIRECT_DUPLICATES, FORUM_MIRROR_THREADS } from './seo-support-config.mjs';
 
 const dist = path.resolve('dist');
-const SITE = 'https://cheatsdbd.org';
+const SITE = 'https://cheatsoncehuman.org';
 
 if (!fs.existsSync(dist)) {
   console.error('Missing dist/. Run npm run build first.');

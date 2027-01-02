@@ -18,7 +18,7 @@ const checkoutRedirects = Object.fromEntries(
 // trailingSlash is ignored so middleware can 301 unsashed legacy URLs
 // instead of Astro hard-404ing them under trailingSlash:'always'.
 export default defineConfig({
-  site: 'https://cheatsdbd.org',
+  site: 'https://cheatsoncehuman.org',
   server: {
     host: true,
     port: 4321,

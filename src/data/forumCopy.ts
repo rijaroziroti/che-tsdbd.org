@@ -1,4 +1,4 @@
-﻿import type { ForumPost } from './forum';
+import type { ForumPost } from './forum';
 
 type ForumCopy = Partial<Pick<ForumPost, 'title' | 'excerpt' | 'body' | 'sourceTitle'>> & {
   replies: string[];
@@ -31,19 +31,19 @@ export const forumCopy: Record<string, ForumCopy> = {
     ],
   },
   'aim-drill-safe': {
-    title: 'Any low-pressure way to practise a killer power?',
-    excerpt: 'Looking for a repeatable test before bringing a new sensitivity into a Trial.',
+    title: 'Any low-pressure way to practise a enemies power?',
+    excerpt: 'Looking for a repeatable test before bringing a new sensitivity into a session.',
     body: [
-      'I am trying to get more consistent with ranged killer powers. A full public match gets hectic fast, so I want a simple way to practise the timing first.',
+      'I am trying to get more consistent with ranged enemies powers. A full public match gets hectic fast, so I want a simple way to practise the timing first.',
       'Thinking a custom lobby with one target and the same distance each time. If you have a better routine, I am all ears.',
     ],
     replies: [
-      'That is basically what I did with Huntress. Same spot, same distance, then move the target around.',
+      'That is basically what I did with a still target. Same spot, same distance, then move the target around.',
       'Start slower than you think. I kept rushing the throw and blaming sensitivity for it.',
     ],
   },
   'after-patch': {
-    title: 'Dead by Daylight updated. What do you check first?',
+    title: 'Once Human updated. What do you check first?',
     excerpt: 'My usual settings feel different after the patch; what is your quick check?',
     body: [
       'I let the game finish updating and launch it normally before touching anything else. Then I check my controls and see whether the product status has changed.',
@@ -61,7 +61,7 @@ export const forumCopy: Record<string, ForumCopy> = {
       'The comparison table is probably the safest place to check. I found an older post that listed a different set of features.',
       'If the table is unclear, ask support to confirm what is included today. I would rather get the answer before checkout than guess from a thread.',
     ],
-    sourceTitle: 'Dead by Daylight features: ESP, aim, and settings',
+    sourceTitle: 'Once Human features: ESP, aim, and settings',
     replies: [
       'I asked support and they pointed me to the current list. That cleared it up.',
       'Same here. Old guides can hang around for ages after a product changes.',
@@ -71,7 +71,7 @@ export const forumCopy: Record<string, ForumCopy> = {
     title: 'How does your group practise a map route?',
     excerpt: 'We keep changing plans mid-match. Looking for a route drill that is easy to repeat.',
     body: [
-      'Our group is trying to make cleaner callouts around generators and the exit gates. We usually change the route after one bad match, which probably is not helping.',
+      'Our group is trying to make cleaner callouts around objectives and extraction points. We usually change the route after one bad encounter, which probably is not helping.',
       'Do you stick with one path for a few runs, or split up and compare what worked afterward?',
     ],
     replies: [
@@ -83,10 +83,10 @@ export const forumCopy: Record<string, ForumCopy> = {
     title: 'What do you keep on your overlay?',
     excerpt: 'My screen gets busy fast. Curious which markers people actually leave enabled.',
     body: [
-      'I had every label turned on and it was just noise. What do you keep visible during a Trial, and what do you hide until you need it?',
+      'I had every label turned on and it was just noise. What do you keep visible during a session, and what do you hide until you need it?',
       'I am trying to leave enough room to read the game normally instead of staring at the overlay the whole time.',
     ],
-    sourceTitle: 'Dead by Daylight player tracking and map awareness',
+    sourceTitle: 'Once Human player tracking and map awareness',
     replies: [
       'I only keep the nearby markers. The rest can wait until I am looking for it.',
       'Turned off two layers and it was instantly easier to see what was happening.',
@@ -96,10 +96,10 @@ export const forumCopy: Record<string, ForumCopy> = {
     title: 'What is a decent first ESP setup?',
     excerpt: 'New to the overlay and trying not to cover the whole screen with labels.',
     body: [
-      'I started with the nearby survivor and killer markers, then switched off the extra labels. That is already enough for me to learn the layout.',
+      'I started with the nearby players and enemies markers, then switched off the extra labels. That is already enough for me to learn the layout.',
       'Any settings you would change right away, or is it better to play a few Trials first and see what you miss?',
     ],
-    sourceTitle: 'Dead by Daylight player tracking and map awareness',
+    sourceTitle: 'Once Human player tracking and map awareness',
     replies: [
       'I left the defaults alone for a few matches first. Easier to figure out what I actually wanted.',
       'Distance and one marker type is plenty to start with. Add more later if you need it.',
@@ -109,10 +109,10 @@ export const forumCopy: Record<string, ForumCopy> = {
     title: 'What FOV setting works for you?',
     excerpt: 'I widened the view, but now it is harder to judge distance.',
     body: [
-      'I bumped FOV up and like seeing more of the sides, but distant survivors look smaller now. Curious where other people landed.',
+      'I bumped FOV up and like seeing more of the sides, but distant players look smaller now. Curious where other people landed.',
       'I saved my old setting so I can compare instead of chasing a number from someone else’s setup.',
     ],
-    sourceTitle: 'Dead by Daylight field of view: detail and awareness',
+    sourceTitle: 'Once Human field of view: detail and awareness',
     replies: [
       'Small changes worked better for me. Big jumps made the whole game feel strange.',
       'Keep the old profile around. I went back to mine after a few matches.',
@@ -125,7 +125,7 @@ export const forumCopy: Record<string, ForumCopy> = {
       'My aim feels a little jumpy, but I have also been getting frame drops. Before I change the profile again, what would you check first?',
       'I know changing a bunch of sliders together makes it impossible to tell what helped. Just looking for a sensible first step.',
     ],
-    sourceTitle: 'Dead by Daylight soft aim: practice and settings',
+    sourceTitle: 'Once Human soft aim: practice and settings',
     replies: [
       'Check frame rate and input delay first. I spent an hour tuning around a stutter.',
       'Save the current profile, then move one setting a little. You can always roll it back.',

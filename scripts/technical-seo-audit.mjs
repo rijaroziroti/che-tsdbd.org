@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const ORIGIN = 'https://cheatsdbd.org';
+const ORIGIN = 'https://cheatsoncehuman.org';
 
 const checks = [];
 
@@ -56,7 +56,7 @@ function loadSitemapPageUrls() {
     for (const m of raw.matchAll(/<loc>([^<]+)<\/loc>/g)) {
       try {
         const u = new URL(m[1]);
-        if (u.hostname === 'cheatsdbd.org') urls.add(u.pathname);
+        if (u.hostname === 'cheatsoncehuman.org') urls.add(u.pathname);
       } catch {
         /* skip */
       }
@@ -80,8 +80,8 @@ const robotsPath = path.join(dist, 'robots.txt');
 if (!fs.existsSync(robotsPath)) fail('robots', 'robots.txt published');
 else {
   const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (!/Sitemap:\s*https:\/\/cheatsdbd\.org\/sitemap-index\.xml/i.test(robots)) {
-    fail('robots', 'Sitemap URL uses https://cheatsdbd.org', 'Wrong or missing Sitemap line');
+  if (!/Sitemap:\s*https:\/\/cheatsoncehuman\.org\/sitemap-index\.xml/i.test(robots)) {
+    fail('robots', 'Sitemap URL uses https://cheatsoncehuman.org', 'Wrong or missing Sitemap line');
   } else pass('robots', 'Sitemap directive (HTTPS .org)');
   if (!/Disallow:\s*\/go\//i.test(robots)) fail('robots', 'Disallow /go/ for checkout hops');
   else pass('robots', 'Checkout /go/ disallowed');
@@ -125,9 +125,9 @@ for (const file of htmlFiles) {
   }));
 
   if (canonical.startsWith('http://')) httpCanonical.push(pathname);
-  if (canonical.includes('cheatsdbd.org') && canonical.startsWith('https://')) {
+  if (canonical.includes('cheatsoncehuman.org') && canonical.startsWith('https://')) {
     /* ok */
-  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://cheatsdbd.org')) {
+  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://cheatsoncehuman.org')) {
     if (isGo) {
       /* external checkout canonical expected */
     } else if (noindex && pathname === '/blog/elite/') {
@@ -184,7 +184,7 @@ for (const file of htmlFiles) {
   }
   for (const block of ldScripts) {
     const json = block.replace(/<script[^>]*>/i, '').replace(/<\/script>/i, '');
-    if (json.includes('http://buydbdcheats')) httpUrls++;
+    if (json.includes('http://buyoncehumancheats')) httpUrls++;
     try {
       const data = JSON.parse(json);
       if (!data['@context']?.includes('schema.org')) {

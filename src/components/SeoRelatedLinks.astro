@@ -19,26 +19,26 @@ const defaultLinks: LinkItem[] = [
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
   { href: '/blog/buy-guide/', label: 'Cheat subscription worth it?' },
   { href: '/blog/runner-roles/', label: 'Runner Guide: Abilities and Roles' },
-  { href: '/blog/free/', label: 'Free Dead by Daylight Tools Guide' },
-  { href: '/blog/dbd-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
-  { href: '/blog/are-dbd-cheats-safe/', label: 'Dead by Daylight Account Safety Guide' },
-  { href: '/blog/patch-day/', label: 'Dead by Daylight patch-day checklist' },
+  { href: '/blog/free/', label: 'Free Once Human Tools Guide' },
+  { href: '/blog/oncehuman-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
+  { href: '/blog/once-human-guide-features-settings-overview/', label: 'Once Human Features and Settings Guide' },
+  { href: '/blog/patch-day/', label: 'Once Human patch-day checklist' },
   { href: '/blog/external/', label: 'External loader & cloud DMA' },
   { href: '/blog/map-overlay/', label: 'Map awareness and floor spacing' },
   { href: '/blog/recoil/', label: 'aim timing practice guide' },
-  { href: '/products/dbd-cheats/pro/', label: 'Open Pro shooting tier' },
-  { href: '/products/dbd-cheats/unlock-all/', label: 'Dead by Daylight skin changer product page' },
-  { href: '/products/dbd-cheats/utilities/', label: 'HWID UGC unlock utility table' },
+  { href: '/products/oncehuman-cheats/pro/', label: 'Open Pro shooting tier' },
+  { href: '/products/oncehuman-cheats/unlock-all/', label: 'Once Human skin changer product page' },
+  { href: '/products/oncehuman-cheats/utilities/', label: 'HWID UGC unlock utility table' },
   { href: ROUTES.blog, label: 'Read checkout and tier guides' },
   { href: ROUTES.faq, label: 'Open buying FAQ answers' },
   { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the Dead by Daylight Cheats store' },
+  { href: '/about/', label: 'About the Once Human Cheats store' },
   { href: '/support/', label: 'Open Discord support tickets' },
   { href: '/privacy/', label: 'Read the privacy policy' },
 ];
 
-const { title = 'Shop Dead by Daylight cheats & guides', links = defaultLinks } = Astro.props;
-const checkout = checkoutPath('dbd');
+const { title = 'Shop Once Human cheats & guides', links = defaultLinks } = Astro.props;
+const checkout = checkoutPath('oncehuman');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

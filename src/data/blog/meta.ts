@@ -1,6 +1,7 @@
 import type { BlogBlock, BlogPostFull } from './types';
 
-const WORDS_PER_MINUTE = 150;
+// Use a calm reading pace for the site's plain-language guides.
+const WORDS_PER_MINUTE = 120;
 
 function blockText(block: BlogBlock): string {
   switch (block.type) {

@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("Dead by Daylight cheat products hub", ROUTES.products);
-const productsHubAlt = link("main Dead by Daylight products catalog", ROUTES.products);
+const productsHub = link("Once Human cheat products hub", ROUTES.products);
+const productsHubAlt = link("main Once Human products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("Dead by Daylight skin changer", "/go/skin-changer/");
+const skin = link("Once Human skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("Dead by Daylight buy guides archive", ROUTES.blog);
+const blog = link("Once Human buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
 const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "Dead by Daylight cheats features guide",
+  "Once Human cheats features guide",
   blogPostPath("features"),
 );
 const guideRunnerRoles = link("Runner abilities and roles guide", blogPostPath("runner-roles"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "Dead by Daylight patch day checklist",
+  "Once Human patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a Dead by Daylight cheat subscription worth it",
+  "is a Once Human cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -89,9 +89,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if Dead by Daylight cheats are online?",
+    q: "Where do I check if Once Human cheats are online?",
     a: a(
-      "Check the status page on cheatsdbd.org or the Discord #status channel. Check again after a game or anti-cheat update.",
+      "Check the status page on cheatsoncehuman.org or the Discord #status channel. Check again after a game or anti-cheat update.",
     ),
   },
   {
@@ -107,7 +107,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using Dead by Daylight cheats?",
+    q: "Can I get banned using Once Human cheats?",
     a: a(
       "Yes, there is always a risk of getting banned when using cheats without a HWID spoofer. Our cheat receives regular anti-cheat updates, and the HWID spoofer is designed to change hardware identifiers. However, neither can guarantee protection against bans.",
     ),
@@ -135,13 +135,13 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("Dead by Daylight Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("Once Human Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is Dead by Daylight ESP and what does it show?",
+    q: "What is Once Human ESP and what does it show?",
     a: `ESP adds on-screen markers for players and selected objects. The exact options depend on the current build. ${lite} is the awareness plan; ${pro} adds aim options. See the ${guideEsp} or check the ${litePage} for the current list.`,
     scopes: ["lite", "pro"],
   },
@@ -180,7 +180,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "no-aim timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does aim timing assist work in Dead by Daylight?",
+    q: "How does aim timing assist work in Once Human?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
@@ -188,7 +188,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "match-prep",
     topic: "plans",
     icon: "faqRankTiers",
-    q: "What should I check before a Dead by Daylight match?",
+    q: "What should I check before a Once Human match?",
     a: `Check your controls, game version, and current status notes after an update. For team roles, read ${guideRunnerRoles} and pick one job to focus on this match. Change one setting at a time so you can tell what helped.`,
   },
   {
@@ -210,7 +210,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are Dead by Daylight cheats guaranteed?",
+    q: "Are Once Human cheats guaranteed?",
     a: a(
       "No. A status label is not a safety guarantee. Check the latest update notes and remember that third-party tools can put your account at risk.",
     ),
@@ -259,15 +259,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the Dead by Daylight install?",
-    a: `Dead by Daylight Cheats runs external with cloud config sync, no files are written into the Dead by Daylight install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the Once Human install?",
+    a: `Once Human Cheats runs external with cloud config sync, no files are written into the Once Human install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as Dead by Daylight cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid Dead by Daylight cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as Once Human cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid Once Human cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -303,9 +303,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "anti-cheat-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or Dead by Daylight update?",
+    q: "What should I do after a anti-cheat or Once Human update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new Dead by Daylight version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new Once Human version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
@@ -313,7 +313,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "setup",
     icon: "faqEacUpdate",
     q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify Dead by Daylight files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    a: `Not necessarily. Verify Once Human files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,7 +321,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and Dead by Daylight client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and Once Human client build. Staff walk through loader setup live.",
     ),
   },
   {
@@ -329,7 +329,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqServerModes",
     q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which Dead by Daylight modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    a: `Mode compatibility can change. Ask support which Once Human modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private Dead by Daylight cheats?",
+    q: "What are private Once Human cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. Dead by Daylight Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. Once Human Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "Dead by Daylight topics",
-    title: "Browse Dead by Daylight cheat answers by category",
+    eyebrow: "Once Human topics",
+    title: "Browse Once Human cheat answers by category",
     subtitle:
-      "Filter Dead by Daylight plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter Once Human plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate Dead by Daylight cheats from cheatsdbd.org tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate Once Human cheats from cheatsoncehuman.org tiers, and carries ban risk.",
       ),
     },
     {
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each Dead by Daylight update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each Once Human update or major patch.",
       ),
     },
   ],
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-anti-cheat",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a Dead by Daylight patch?",
+      q: "How fast do builds update after a Once Human patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after Dead by Daylight update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after Once Human update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -761,7 +761,7 @@ const productsHubPageFaqs: SiteFaqItem[] = [
     id: "hub-utilities-separate",
     topic: "products",
     icon: "faqHwidWhen",
-    q: "Are HWID Spoofer and UGC included with a Dead by Daylight product?",
+    q: "Are HWID Spoofer and UGC included with a Once Human product?",
     a: a(
       "No. HWID Spoofer, UGC appeal tools, skin preview, and Cloud DMA are separate utilities with their own listings. Check each product page for its purpose, requirements, and current availability.",
     ),
@@ -784,7 +784,7 @@ const blogHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBlogGuideStart",
     q: "Where should I start on the guides page?",
     a: a(
-      "Start with the basic Dead by Daylight guide, then open the settings, aim practice, or patch-day article that matches your question. Each guide focuses on one topic and links to related help.",
+      "Start with the basic Once Human guide, then open the settings, aim practice, or patch-day article that matches your question. Each guide focuses on one topic and links to related help.",
     ),
   },
   {
@@ -841,7 +841,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqExternalLoader",
     q: "The game or loader will not start—what should I send support?",
     a: a(
-      "Copy the full error message, verify Dead by Daylight files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
+      "Copy the full error message, verify Once Human files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
     ),
   },
   {

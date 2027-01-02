@@ -53,7 +53,7 @@ export const PRODUCT_FEATURE_FLIP_CARDS: ProductFeatureFlipCard[] = [
     bullets: [
       { title: 'Stream-proof mode', desc: 'Hide overlays from OBS game capture when you record.' },
       { title: 'Product portal', desc: 'Use the official product portal for current access instructions.' },
-      { title: 'Patch status', desc: 'Check current availability after a Dead by Daylight update.' },
+      { title: 'Patch status', desc: 'Check current availability after a Once Human update.' },
     ],
   },
   {

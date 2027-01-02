@@ -1,11 +1,11 @@
-import { dbd_IMAGE_URLS } from '../dbdImageUrls';
+import { oncehuman_IMAGE_URLS } from '../oncehumanImageUrls';
 
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use dbd-raid / dbd-operator assets.)
+ * (Hero carousel and article bodies use oncehuman-raid / oncehuman-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  ...dbd_IMAGE_URLS,
+  ...oncehuman_IMAGE_URLS,
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `Dead by Daylight raid image for ${title}`;
+  return `Once Human raid image for ${title}`;
 }
 
 export function resolveBlogOgImage(image: string): string {

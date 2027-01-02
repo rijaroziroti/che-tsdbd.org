@@ -1,6 +1,6 @@
-# Agentic SEO Audit — cheatsdbd.org
+# Agentic SEO Audit — cheatsoncehuman.org
 
-Generated: 2026-12-24
+Generated: 2027-01-02
 
 Framework: [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) (Node-aligned baseline).
 

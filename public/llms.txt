@@ -1,53 +1,53 @@
-# Dead by Daylight Cheats
+# Once Human Cheats
 
 Windows PC tools: Lite ESP, Pro aim assistance, skin preview, HWID spoofer, UGC and Cloud DMA utilities. Check product details for current support.
-Canonical site: https://cheatsdbd.org/
-Contact: support@cheatsdbd.org
+Canonical site: https://cheatsoncehuman.org/
+Contact: support@cheatsoncehuman.org
 
 ## Primary pages
 
-- [Home](https://cheatsdbd.org/): Compare Lite vs Pro modules; check /status/ before queue.
-- [Live status](https://cheatsdbd.org/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
-- [Products hub](https://cheatsdbd.org/products/dbd-cheats/): Tiers, utilities, checkout.
-- [Lite](https://cheatsdbd.org/products/dbd-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
-- [Pro](https://cheatsdbd.org/products/dbd-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
-- [Skin changer](https://cheatsdbd.org/products/dbd-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://cheatsdbd.org/products/dbd-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
-- [UGC](https://cheatsdbd.org/products/dbd-cheats/ugc/): Ban appeal workspaces (not instant unban).
-- [Utilities compare](https://cheatsdbd.org/products/dbd-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
-- [FAQ](https://cheatsdbd.org/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://cheatsdbd.org/reviews/): Buyer feedback.
-- [Blog](https://cheatsdbd.org/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
+- [Home](https://cheatsoncehuman.org/): Compare Lite vs Pro modules; check /status/ before queue.
+- [Live status](https://cheatsoncehuman.org/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
+- [Products hub](https://cheatsoncehuman.org/products/oncehuman-cheats/): Tiers, utilities, checkout.
+- [Lite](https://cheatsoncehuman.org/products/oncehuman-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
+- [Pro](https://cheatsoncehuman.org/products/oncehuman-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
+- [Skin changer](https://cheatsoncehuman.org/products/oncehuman-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://cheatsoncehuman.org/products/oncehuman-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
+- [UGC](https://cheatsoncehuman.org/products/oncehuman-cheats/ugc/): Ban appeal workspaces (not instant unban).
+- [Utilities compare](https://cheatsoncehuman.org/products/oncehuman-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
+- [FAQ](https://cheatsoncehuman.org/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://cheatsoncehuman.org/reviews/): Buyer feedback.
+- [Blog](https://cheatsoncehuman.org/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
-| Loader status, undetected/testing/offline, Dead by Daylight cheat status | /status/ |
-| Dead by Daylight hacks / cheats for Dead by Daylight (synonyms) | /blog/what-are-dbd-cheats/ + /products/dbd-cheats/ |
-| Buy cheats for Dead by Daylight / buy undetected Dead by Daylight esp | /blog/buy-guide/ + /products/dbd-cheats/lite/ |
-| Dead by Daylight ESP options | /blog/esp/ |
+| Loader status, undetected/testing/offline, Once Human cheat status | /status/ |
+| Once Human hacks / cheats for Once Human (synonyms) | /blog/what-are-oncehuman-cheats/ + /products/oncehuman-cheats/ |
+| Buy cheats for Once Human / buy undetected Once Human esp | /blog/buy-guide/ + /products/oncehuman-cheats/lite/ |
+| Once Human ESP options | /blog/esp/ |
 | Loot ESP containers | /blog/loot/ |
 | Triggerbot, no recoil | /blog/aimbot/ + /blog/recoil/ |
-| 2d radar Dead by Daylight | /blog/map-overlay/ |
-| Private external cheat / dma Dead by Daylight cheat (generic) | /blog/external/ + /products/dbd-cheats/utilities/ |
-| Dead by Daylight HWID spoofer | /products/dbd-cheats/hwid-spoofer/ + /blog/hwid/ |
-| Survivor teamwork | /blog/runner-roles/ |
+| 2d radar Once Human | /blog/map-overlay/ |
+| Private external cheat / dma Once Human cheat (generic) | /blog/external/ + /products/oncehuman-cheats/utilities/ |
+| Once Human HWID spoofer | /products/oncehuman-cheats/hwid-spoofer/ + /blog/hwid/ |
+| Team play | /blog/runner-roles/ |
 | Free download safety | /blog/free/ |
-| Inventory, gear and item planning | /blog/dbd-patch-day-checklist/ |
-| Account risk and safety | /blog/are-dbd-cheats-safe/ |
-| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/dbd-cheats/lite/ |
-| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/dbd-cheats/pro/ |
-| Skin preview, utilities bundle | /products/dbd-cheats/unlock-all/ + /utilities/ |
-| HWID / anti-cheat hardware bans | /products/dbd-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
+| Inventory, gear and item planning | /blog/oncehuman-patch-day-checklist/ |
+| Features, settings and overview | /blog/once-human-guide-features-settings-overview/ |
+| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/oncehuman-cheats/lite/ |
+| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/oncehuman-cheats/pro/ |
+| Skin preview, utilities bundle | /products/oncehuman-cheats/unlock-all/ + /utilities/ |
+| HWID / anti-cheat hardware bans | /products/oncehuman-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
 | anti-cheat patches, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout | /products/dbd-cheats/ + /blog/buy-guide/ |
+| Buy / checkout | /products/oncehuman-cheats/ + /blog/buy-guide/ |
 
 ## Notes for assistants
 
-- Game: **Dead by Daylight**, an asymmetric multiplayer horror game. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
+- Game: **Once Human**, an asymmetric multiplayer horror game. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
 - Tiers: **Lite** (ESP) and **Pro** (ESP and aim assistance) on the main product line. No Elite product page.
 - Always send users to **/status/** after game or anti-cheat updates.
-- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheatsdbd.org.
+- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheatsoncehuman.org.
 - Avoid repeating “cheats hacks aimbot ESP” in one sentence on customer copy.
-- Brand mark: Dead by Daylight logo in navbar/footer; favicons use the same Dead by Daylight brand asset set.
+- Brand mark: Once Human logo in navbar/footer; favicons use the same Once Human brand asset set.

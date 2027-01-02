@@ -1,4 +1,4 @@
-/* How it works — index.html Dead by Daylight + steps locked to path coordinates (viewBox 120×920) */
+/* How it works — index.html Once Human + steps locked to path coordinates (viewBox 120×920) */
 .workflow-section {
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -88,20 +88,20 @@ html:not(.dark) .workflow-section {
 }
 
 /*
- * Dead by Daylight + steps share one box (920 viewBox height).
- * Circle center = dbd-left + (pathX/120)×dbd-width; step margin-left offsets row.
+ * Once Human + steps share one box (920 viewBox height).
+ * Circle center = oncehuman-left + (pathX/120)×oncehuman-width; step margin-left offsets row.
  */
 .workflow-section__steps-panel {
-  --wf-dbd-left: 1.125rem;
-  --wf-dbd-width: 7.5rem;
+  --wf-oncehuman-left: 1.125rem;
+  --wf-oncehuman-width: 7.5rem;
   --wf-circle: 3.5rem;
   --wf-circle-r: 1.75rem;
   --wf-path-h: 920;
-  --wf-ml-left: calc(var(--wf-dbd-left) + 10 / 120 * var(--wf-dbd-width) - var(--wf-circle-r));
-  --wf-ml-right: calc(var(--wf-dbd-left) + 76 / 120 * var(--wf-dbd-width) - var(--wf-circle-r));
+  --wf-ml-left: calc(var(--wf-oncehuman-left) + 10 / 120 * var(--wf-oncehuman-width) - var(--wf-circle-r));
+  --wf-ml-right: calc(var(--wf-oncehuman-left) + 76 / 120 * var(--wf-oncehuman-width) - var(--wf-circle-r));
 
   position: relative;
-  /* 80% of prior timeline height — dbd/steps use % tops so alignment stays the same */
+  /* 80% of prior timeline height — oncehuman/steps use % tops so alignment stays the same */
   min-height: 28.8rem;
   padding: 0.5rem 0 2rem;
 }
@@ -116,9 +116,9 @@ html:not(.dark) .workflow-section {
   display: none;
   position: absolute;
   top: 0;
-  left: var(--wf-dbd-left);
+  left: var(--wf-oncehuman-left);
   z-index: 0;
-  width: var(--wf-dbd-width);
+  width: var(--wf-oncehuman-width);
   height: 100%;
   pointer-events: none;
   color: color-mix(in oklch, var(--foreground) 72%, transparent);
@@ -150,7 +150,7 @@ html:not(.dark) .workflow-section {
     transform: translateY(-50%);
   }
 
-  /* 01 left (unchanged) → 02 right → 03 left → 04 right on the index.html Dead by Daylight */
+  /* 01 left (unchanged) → 02 right → 03 left → 04 right on the index.html Once Human */
   .workflow-step--1 {
     top: calc(26 / var(--wf-path-h) * 100%);
     margin-left: var(--wf-ml-left);

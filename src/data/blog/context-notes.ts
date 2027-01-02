@@ -1,5 +1,5 @@
 import type { BlogPostFull } from './types';
-import { isdbdGuideSlug } from './dbdGuides';
+import { isoncehumanGuideSlug } from './oncehumanGuides';
 
 const BY_TAG: Record<string, string[]> = {
   Features: [
@@ -19,7 +19,7 @@ const BY_TAG: Record<string, string[]> = {
   ],
   Updates: [
     'Patch-week scribbles — read the status line before you treat any screenshot as current.',
-    'Dead by Daylight team moves fast; dates in here track when we last re-tested, not when the meme started.',
+    'Once Human team moves fast; dates in here track when we last re-tested, not when the meme started.',
   ],
 };
 
@@ -29,13 +29,13 @@ const BY_SLUG: Record<string, string> = {
   'lite-vs-pro':
     'Choose one job you want your Runner Shell to handle, then build the rest of your run around it.',
   'patch-day':
-    'The checklist lives on my second monitor every time Dead by Daylight team drops a patch.',
+    'The checklist lives on my second monitor every time Once Human team drops a patch.',
   skins:
     'Skin preview is client-only — learned that the awkward way streaming to two viewers.',
   hwid:
     'Spoof flow here matches what support made me do on a ticket, not a YouTube montage.',
   esp: 'ESP distances in the screenshots are what I run on community servers, not max-range clutter.',
-  'are-dbd-cheats-safe':
+  'are-oncehuman-cheats-safe':
     'Pick a clear objective, keep a second route in mind, and leave enough time to extract with your crew.',
 };
 
@@ -46,8 +46,8 @@ function hashSlug(slug: string): number {
 }
 
 export function getBlogContextNote(post: BlogPostFull): string {
-  if (isdbdGuideSlug(post.slug)) {
-    return 'Try the idea in a short Dead by Daylight practice session, then keep the setting or habit that helps your actual mode.';
+  if (isoncehumanGuideSlug(post.slug)) {
+    return 'Try the idea in a short Once Human practice session, then keep the setting or habit that helps your actual mode.';
   }
   if (BY_SLUG[post.slug]) return BY_SLUG[post.slug];
   const pool = BY_TAG[post.tag] ?? BY_TAG.Guides;
@@ -61,7 +61,7 @@ const OUTROS = [
 ];
 
 export function getBlogEditorOutro(post: BlogPostFull): string {
-  if (isdbdGuideSlug(post.slug)) {
+  if (isoncehumanGuideSlug(post.slug)) {
     return 'Game updates can change settings and animations. Check current compatibility, then test your setup before a competitive session.';
   }
   return OUTROS[hashSlug(post.slug) % OUTROS.length]!;

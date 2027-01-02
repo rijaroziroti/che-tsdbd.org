@@ -2,12 +2,12 @@ import type { BlogPostFull } from './types';
 
 export const buyGuidePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Is a Dead by Daylight Cheat Subscription Worth It?',
+  title: 'Is a Once Human Cheat Subscription Worth It?',
   slug: 'buy-guide',
-  seoTitle: 'Is a Dead by Daylight Cheat Subscription Worth It? | Buyer Guide',
-  image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/dbd/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1798715283976-r7op1k-dbd-img-3.webp',
-  imageAlt: 'Dead by Daylight match with player ESP markers on PC',
-  desc: 'When a rolling license on cheatsdbd.org makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
+  seoTitle: 'Is a Once Human Cheat Subscription Worth It? | Buyer Guide',
+  image: 'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/oncehuman/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1798715283976-r7op1k-oncehuman-img-3.webp',
+  imageAlt: 'Once Human match with player ESP markers on PC',
+  desc: 'When a rolling license on cheatsoncehuman.org makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
   date: 'Dec 12, 2026',
   readTime: '6 min read',
   author: 'Editorial team',
@@ -15,7 +15,7 @@ export const buyGuidePost: BlogPostFull = {
   faqs: [
     {
       q: 'Is a subscription better than a one-time key?',
-      a: 'Compare the current license term, update policy, support and price. Ask support to confirm Dead by Daylight compatibility before buying or renewing.',
+      a: 'Compare the current license term, update policy, support and price. Ask support to confirm Once Human compatibility before buying or renewing.',
     },
     {
       q: 'Do I need every module turned on?',
@@ -23,13 +23,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       q: 'What if a patch breaks the cheat?',
-      a: 'Stop using third-party software until support confirms compatibility with the new Dead by Daylight version. A status label alone does not guarantee safety.',
+      a: 'Stop using third-party software until support confirms compatibility with the new Once Human version. A status label alone does not guarantee safety.',
     },
   ],
   body: [
     {
       type: 'p',
-      text: 'A Dead by Daylight subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
+      text: 'A Once Human subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
     },
     {
       type: 'h2',
@@ -38,7 +38,7 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'An external loader that tracks current Dead by Daylight Steam builds, not a frozen menu from last year.',
+        'An external loader that tracks current Once Human Steam builds, not a frozen menu from last year.',
         'Portal delivery, license on your machine, and cloud presets so reinstalls do not wipe your sliders.',
         'Online, Updating, and Offline labels so you know when not to inject after a patch.',
         'Discord help for portal login, preset tuning, and recovery tools when something breaks.',
@@ -92,8 +92,8 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Ban risk: no vendor sells zero risk. Read [are Dead by Daylight cheats safe?](/blog/are-dbd-cheats-safe/) first.',
-        'Hardware flags need the [HWID Spoofer](/products/dbd-cheats/hwid-spoofer/) utility as a separate purchase.',
+        'Ban risk: no vendor sells zero risk. Read [the Once Human features and settings guide](/blog/once-human-guide-features-settings-overview/) first.',
+        'Hardware flags need the [HWID Spoofer](/products/oncehuman-cheats/hwid-spoofer/) utility as a separate purchase.',
         'Patch nights: expect downtime while status is Updating; follow the [patch-day checklist](/blog/patch-day/).',
         'Your first week is mostly tuning, not instant wins.',
       ],
@@ -106,7 +106,7 @@ export const buyGuidePost: BlogPostFull = {
       type: 'ul',
       items: [
         'Open [status page](/status/) and Discord #status. confirm availability.',
-        'Read the [products hub](/products/dbd-cheats/) feature list. Utilities are separate checkouts.',
+        'Read the [products hub](/products/oncehuman-cheats/) feature list. Utilities are separate checkouts.',
         'Use Get access on the site, not random DM links.',
         'Portal login, download the current loader, load a calm preset, test on a low-pop server.',
         'Re-download after hotfixes. Do not trust old installer attachments.',
@@ -118,13 +118,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after Dead by Daylight patches.',
+      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after Once Human patches.',
     },
     {
       type: 'cta',
       title: 'Check status, then checkout',
       text: 'Open the products hub when Online. Skip sessions while Updating.',
-      href: '/go/dbd/',
+      href: '/go/oncehuman/',
     },
     {
       type: 'p',

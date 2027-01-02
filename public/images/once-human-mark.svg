@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Once Human</title>
+  <path d="M128 15 230 74v108l-102 59L26 182V74z" fill="#111318" stroke="#d9a15b" stroke-width="9"/>
+  <text x="128" y="151" text-anchor="middle" fill="#f4eee5" font-family="Arial,sans-serif" font-size="91" font-weight="700">OH</text>
+</svg>

@@ -2,10 +2,10 @@
  * Thin or supporting blog URLs: noindex + canonical to the primary guide (avoids cannibalization).
  */
 export const BLOG_CANONICAL_ALIASES: Record<string, string> = {
-  'buy-dbd-combat-assist-ranked': '/blog/buy-guide/',
-  'dbd-combat-assist-silent-magic-bullet': '/blog/recoil/',
-  'dbd-resources-aim': '/blog/recoil/',
-  'dbd-esp-ESP': '/blog/esp/',
+  'buy-oncehuman-combat-assist-ranked': '/blog/buy-guide/',
+  'oncehuman-combat-assist-silent-magic-bullet': '/blog/recoil/',
+  'oncehuman-resources-aim': '/blog/recoil/',
+  'oncehuman-esp-ESP': '/blog/esp/',
   roles: '/blog/runner-roles/',
   vehicles: '/blog/map-overlay/',
   cameras: '/blog/fov/',

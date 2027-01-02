@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  dbd: 'dbd',
+  oncehuman: 'oncehuman',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,32 +23,32 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'dbd';
+  return 'oncehuman';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'dbd'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'oncehuman'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'dbd'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'oncehuman'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'dbd'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'oncehuman'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'dbd'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'oncehuman'): string {
   return CHECKOUT[product];
 }
 
-/** default dbd tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('dbd');
+/** default oncehuman tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('oncehuman');
 
 /** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
@@ -56,7 +56,7 @@ export function checkoutForSlug(_slug: string): string {
   if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
   if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
   if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
-  return checkoutPath('dbd');
+  return checkoutPath('oncehuman');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -67,7 +67,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'dbd') return checkoutPath('dbd');
+    if (slug === 'oncehuman') return checkoutPath('oncehuman');
   }
 
   if (!href.startsWith('http')) {
@@ -93,13 +93,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('dbd-novaxware') ||
-    href.includes('%2Fproducts%2Fdbd-novaxware') ||
-    href.includes('dbd-cheats') ||
-    href.includes('%2Fproducts%2Fdbd') ||
-    href.includes('/products/dbd')
+    href.includes('oncehuman-novaxware') ||
+    href.includes('%2Fproducts%2Foncehuman-novaxware') ||
+    href.includes('oncehuman-cheats') ||
+    href.includes('%2Fproducts%2Foncehuman') ||
+    href.includes('/products/oncehuman')
   ) {
-    return checkoutPath('dbd');
+    return checkoutPath('oncehuman');
   }
 
   return href;

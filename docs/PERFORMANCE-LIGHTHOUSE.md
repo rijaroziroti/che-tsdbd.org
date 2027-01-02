@@ -49,7 +49,7 @@ Raw JSON:
 ## Re-run
 
 ```bash
-cd cheatsdbd.org-main/source
+cd cheatsoncehuman.org-main/source
 npm run build
 npm run preview -- --port 4173
 node scripts/run-lighthouse.mjs after

@@ -1,7 +1,7 @@
 {
-  "name": "Dead by Daylight Cheats",
-  "short_name": "DBD Cheats",
-  "description": "Dead by Daylight product information, guides, reviews and support.",
+  "name": "Once Human Cheats",
+  "short_name": "Once Human",
+  "description": "Once Human product information, guides, reviews and support.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -10,12 +10,12 @@
   "lang": "en-US",
   "icons": [
     {
-      "src": "/images/dead-by-daylight-logo.webp",
+      "src": "https://i.ibb.co/FMFXHNL/b08d675c-f509-47ab-ad9b-9a1b1e3b7ef2.webp",
       "sizes": "192x192",
       "type": "image/webp"
     },
     {
-      "src": "/images/dead-by-daylight-logo.webp",
+      "src": "https://i.ibb.co/FMFXHNL/b08d675c-f509-47ab-ad9b-9a1b1e3b7ef2.webp",
       "sizes": "512x512",
       "type": "image/webp"
     }

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Once Human</title>
+  <defs>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e6aa5a"/>
+      <stop offset="1" stop-color="#a94739"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="#111318"/>
+  <path d="M512 126 836 314v396L512 898 188 710V314z" fill="none" stroke="url(#ember)" stroke-width="28"/>
+  <path d="M512 260 718 380v264L512 764 306 644V380z" fill="#191c22" stroke="#d9a15b" stroke-width="10"/>
+  <text x="512" y="550" text-anchor="middle" fill="#f4eee5" font-family="Arial,sans-serif" font-size="116" font-weight="700" letter-spacing="8">OH</text>
+  <text x="512" y="836" text-anchor="middle" fill="#d9a15b" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="10">ONCE HUMAN</text>
+</svg>

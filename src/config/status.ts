@@ -22,49 +22,49 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Confirm current Dead by Daylight compatibility and availability with support before purchase.';
+  'Confirm current Once Human compatibility and availability with support before purchase.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'Dead by Daylight Lite',
+    name: 'Once Human Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/dbd-cheats/lite/',
+    href: '/products/oncehuman-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'Dead by Daylight Pro',
+    name: 'Once Human Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/dbd-cheats/pro/',
+    href: '/products/oncehuman-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/dbd-cheats/unlock-all/',
+    href: '/products/oncehuman-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/dbd-cheats/hwid-spoofer/',
+    href: '/products/oncehuman-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/dbd-cheats/ugc/',
+    href: '/products/oncehuman-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/dbd-cheats/utilities/',
+    href: '/products/oncehuman-cheats/utilities/',
   },
 ];

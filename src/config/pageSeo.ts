@@ -10,162 +10,162 @@ export const META_DESC_MAX = 150;
 
 /** Curated search snippets for each primary site page. Descriptions stay under 150 characters. */
 const PAGE_SEARCH_META: Record<string, Pick<PageSeoEntry, 'title' | 'description'>> = {
-  '/': { title: 'Dead by Daylight Cheats | Aimbot, ESP & Loader Status', description: 'Compare Dead by Daylight cheats for PC, review ESP and aim features, and check loader status before choosing a plan.' },
-  '/products/dbd-cheats/': { title: 'Dead by Daylight Cheats for PC | Plans and Features', description: 'Compare Dead by Daylight cheat plans, features, and utilities. Check current availability before checkout.' },
-  '/products/dbd-cheats/lite/': { title: 'Dead by Daylight ESP | Lite Plan Details', description: 'See Lite ESP features for Dead by Daylight, review setup requirements, and check the latest product status.' },
-  '/products/dbd-cheats/pro/': { title: 'Dead by Daylight Pro | Aim Features and ESP', description: 'Review Pro aim options, ESP features, and setup details for Dead by Daylight before upgrading.' },
-  '/products/dbd-cheats/unlock-all/': { title: 'Dead by Daylight Skin Changer | Local Preview', description: 'Learn how the Dead by Daylight skin preview works, what stays local, and what appears to other players.' },
-  '/products/dbd-cheats/hwid-spoofer/': { title: 'Dead by Daylight HWID Spoofer | Setup and Limits', description: 'Review HWID spoofer setup, device compatibility, and account limits before choosing this Dead by Daylight utility.' },
-  '/products/dbd-cheats/ugc/': { title: 'Dead by Daylight UGC | Appeal Organization Tool', description: 'Organize Dead by Daylight appeal notes, screenshots, and timelines. See what UGC can and cannot do.' },
-  '/products/dbd-cheats/utilities/': { title: 'Dead by Daylight Utilities | DMA, HWID, and UGC', description: 'Compare Dead by Daylight DMA, HWID, and UGC tools. Check hardware needs and product details.' },
-  '/products/dbd-cheats/details/': { title: 'Dead by Daylight Cheats | Pricing and Delivery', description: 'Review Dead by Daylight plan features, pricing, and portal delivery. Check status before ordering.' },
-  '/features/': { title: 'Dead by Daylight Features | ESP, Aim, and Utilities', description: 'Explore listed Dead by Daylight ESP, aim, radar, stream-proof, and utility features. Open each page for its published options and limits.' },
-  '/blog/': { title: 'Dead by Daylight Guides | ESP, Setup, and Updates', description: 'Browse Dead by Daylight guides on ESP, settings, setup, account restrictions, and game updates.' },
-  '/compare-guides/': { title: 'Dead by Daylight Guides by Topic | Compare Advice', description: 'Find Dead by Daylight guides for settings, ESP, product features, account safety, and patch-day checks.' },
-  '/forum/': { title: 'Dead by Daylight Forum | Player Discussions', description: 'Read player discussions about Dead by Daylight settings, overlays, updates, and product setup.' },
-  '/reviews/': { title: 'Dead by Daylight Reviews | Buyer Experiences', description: 'Read buyer feedback about Dead by Daylight products, setup, features, and support.' },
-  '/faq/': { title: 'Dead by Daylight Cheats FAQ | Setup and Plans', description: 'Get answers about Dead by Daylight plans, checkout, Windows setup, product status, and account limits.' },
-  '/terms/': { title: 'Dead by Daylight Cheats | Terms of Sale', description: 'Read the terms for Dead by Daylight product access, digital delivery, refunds, and acceptable use.' },
-  '/about/': { title: 'About cheatsdbd.org | Dead by Daylight Guides', description: 'Learn how cheatsdbd.org handles Dead by Daylight guides, status updates, and customer support.' },
-  '/status/': { title: 'Dead by Daylight Loader Status | Live Updates', description: 'Check Dead by Daylight product availability and see whether a loader is online, updating, or offline.' },
-  '/support/': { title: 'Dead by Daylight Support | Orders and Setup', description: 'Get help with Dead by Daylight orders, loader access, and setup errors. Include your order ID.' },
-  '/privacy/': { title: 'cheatsdbd.org Privacy Policy | Data and Requests', description: 'See how cheatsdbd.org handles analytics, support messages, and checkout data, and how to request removal.' },
-  '/404/': { title: 'Page Not Found | cheatsdbd.org', description: 'That page is unavailable. Visit Dead by Daylight products, browse guides, check status, or contact support.' },
+  '/': { title: 'Once Human Cheats for PC | ESP, Aim & Status', description: 'Compare Once Human cheats for PC, review listed features, and check current product status before you choose.' },
+  '/products/oncehuman-cheats/': { title: 'Once Human Cheats | Buy PC Plans and Features', description: 'Compare Once Human cheats, PC plans, features, and separate tools. Review delivery and current status before checkout.' },
+  '/products/oncehuman-cheats/lite/': { title: 'Once Human ESP Plan | Lite Features', description: 'See the Once Human Lite ESP options, display settings, and setup notes. Check current support before choosing this plan.' },
+  '/products/oncehuman-cheats/pro/': { title: 'Once Human Pro Plan | Aim Options and ESP', description: 'Review the Once Human Pro aim options, ESP features, and Windows setup notes. Check the current status before upgrading.' },
+  '/products/oncehuman-cheats/unlock-all/': { title: 'Once Human Skin Preview | Tool Details', description: 'Learn how the Once Human skin preview works, what stays on your screen, and which limits to check before use.' },
+  '/products/oncehuman-cheats/hwid-spoofer/': { title: 'Once Human HWID Tool | Setup and Limits', description: 'Review the Once Human HWID tool, device checks, and setup steps. Learn its limits before deciding if it fits your case.' },
+  '/products/oncehuman-cheats/ugc/': { title: 'Once Human Appeal Workspace | UGC Tool', description: 'Organize Once Human appeal notes, dates, and screenshots in one place. See what the UGC tool can and cannot do.' },
+  '/products/oncehuman-cheats/utilities/': { title: 'Once Human Utility Guide | DMA, HWID and UGC', description: 'Compare Once Human DMA, HWID, and appeal tools. Check hardware needs and product details before choosing a utility.' },
+  '/products/oncehuman-cheats/details/': { title: 'Buy Once Human Cheats | Prices and Delivery', description: 'Compare Once Human cheat prices, listed features, and delivery steps. Check product status before placing an order.' },
+  '/features/': { title: 'Once Human Feature Menu Guide | ESP, Aim & Tools', description: 'See Once Human menu screenshots and plain guides to ESP, aim settings, stream tools, and utilities. Check what each option does before choosing.' },
+  '/blog/': { title: 'Once Human Guides | Settings, Features & Updates', description: 'Browse Once Human guides about features, settings, PC setup, account limits, and what to check after a game update.' },
+  '/compare-guides/': { title: 'Once Human Guide Finder | Browse Topics', description: 'Find a Once Human guide by topic, from PC settings and maps to product features, updates, and account questions.' },
+  '/forum/': { title: 'Once Human Player Forum | Questions and Tips', description: 'Read Once Human player discussions about settings, overlays, team play, updates, and product setup questions.' },
+  '/reviews/': { title: 'Once Human Product Reviews | Buyer Feedback', description: 'Read buyer feedback on Once Human setup, features, updates, and support. Browse reviews by product and rating.' },
+  '/faq/': { title: 'Once Human FAQ | Plans, Setup and Account Limits', description: 'Get answers about Once Human plans, checkout, Windows setup, product status, and account limits before you decide.' },
+  '/terms/': { title: 'Once Human Store Terms | Access and Refunds', description: 'Read the terms for Once Human digital access, delivery, refunds, and acceptable use before placing an order.' },
+  '/about/': { title: 'About Once Human Guides and Support', description: 'Learn how this site shares Once Human product details, status updates, support options, and guide information.' },
+  '/status/': { title: 'Once Human Cheats Status | Online and Updates', description: 'Check Once Human cheats status for online, updating, or offline notices. Review compatibility after each game update.' },
+  '/support/': { title: 'Once Human Support | Orders and Setup Help', description: 'Get help with Once Human orders, access, or setup errors. Include your order ID and the exact message you saw.' },
+  '/privacy/': { title: 'Privacy Policy | Site Data and Requests', description: 'See how this site handles analytics, support messages, and checkout data, and learn how to request data removal.' },
+  '/404/': { title: 'Page Not Found | Once Human Site', description: 'This page is unavailable. Browse Once Human guides, check product status, or visit support for order help.' },
 };
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Dead by Daylight Cheats | Aimbot, ESP & Loader Status',
+    title: 'Once Human Cheats | Aimbot, ESP & Loader Status',
     description:
-      'Compare Dead by Daylight cheats for PC, review ESP and aim options, and check current product status before choosing a plan.',
-    h1: 'Dead by Daylight Cheats for pc',
+      'Compare Once Human cheats for PC, review ESP and aim options, and check current product status before choosing a plan.',
+    h1: 'Once Human Cheats for pc',
     h2: 'ESP, Soft Aim, Loot ESP & Spoofer',
   },
-  '/products/dbd-cheats/': {
-    title: 'Buy Cheats for Dead by Daylight | ESP, Pro & Utilities',
+  '/products/oncehuman-cheats/': {
+    title: 'Buy Cheats for Once Human | ESP, Pro & Utilities',
     description:
-      'Shop Dead by Daylight cheats on Windows—compare Lite ESP, Pro aim assist and utilities. Confirm undetected status and delivery before checkout today.',
-    h1: 'Buy Dead by Daylight Cheats',
+      'Shop Once Human cheats on Windows—compare Lite ESP, Pro aim assist and utilities. Confirm undetected status and delivery before checkout today.',
+    h1: 'Buy Once Human Cheats',
     h2: 'ESP, Aim Features & Utilities',
   },
-  '/products/dbd-cheats/lite/': {
-    title: 'Buy Undetected Dead by Daylight ESP | Lite Tier',
+  '/products/oncehuman-cheats/lite/': {
+    title: 'Buy Undetected Once Human ESP | Lite Tier',
     description:
-      'Review Dead by Daylight player ESP, display options, and current product status. Check compatibility and product details before choosing an option.',
-    h1: 'Dead by Daylight ESP Cheats for PC',
+      'Review Once Human player ESP, display options, and current product status. Check compatibility and product details before choosing an option.',
+    h1: 'Once Human ESP Cheats for PC',
   },
-  '/products/dbd-cheats/pro/': {
-    title: 'Dead by Daylight Pro Cheats | Aim Assist & ESP',
+  '/products/oncehuman-cheats/pro/': {
+    title: 'Once Human Pro Cheats | Aim Assist & ESP',
     description:
-      'Dead by Daylight Pro adds aim assist, triggerbot options and ESP on PC. Review modules, Windows setup and loader status before you upgrade from Lite.',
-    h1: 'Dead by Daylight Pro Cheats: Aim Assist & ESP',
+      'Once Human Pro adds aim assist, triggerbot options and ESP on PC. Review modules, Windows setup and loader status before you upgrade from Lite.',
+    h1: 'Once Human Pro Cheats: Aim Assist & ESP',
   },
-  '/products/dbd-cheats/unlock-all/': {
-    title: 'Dead by Daylight Skin Changer | Local Preview Tool',
+  '/products/oncehuman-cheats/unlock-all/': {
+    title: 'Once Human Skin Changer | Local Preview Tool',
     description:
-      'Preview Dead by Daylight skins locally. Learn what appears on your screen, what others see, and the skin changer limits.',
-    h1: 'Dead by Daylight Skin Changer',
+      'Preview Once Human skins locally. Learn what appears on your screen, what others see, and the skin changer limits.',
+    h1: 'Once Human Skin Changer',
   },
-  '/products/dbd-cheats/hwid-spoofer/': {
-    title: 'Dead by Daylight HWID Spoofer | Device Ban Guide',
+  '/products/oncehuman-cheats/hwid-spoofer/': {
+    title: 'Once Human HWID Spoofer | Device Ban Guide',
     description:
       'Understand device restrictions and what an HWID spoofer claims to change. Review compatibility, setup, and account limits before choosing a product.',
-    h1: 'Dead by Daylight HWID Spoofer for Hardware Bans',
+    h1: 'Once Human HWID Spoofer for Hardware Bans',
   },
-  '/products/dbd-cheats/ugc/': {
-    title: 'Dead by Daylight Ban Appeal Tools | UGC Recovery',
+  '/products/oncehuman-cheats/ugc/': {
+    title: 'Once Human Ban Appeal Tools | UGC Recovery',
     description:
-      'Draft Dead by Daylight ban appeals with timelines, screenshots & notes. UGC recovery tools organize evidence—they do not promise a platform unban.',
-    h1: 'Dead by Daylight Ban Appeal & Account Recovery',
+      'Draft Once Human ban appeals with timelines, screenshots & notes. UGC recovery tools organize evidence—they do not promise a platform unban.',
+    h1: 'Once Human Ban Appeal & Account Recovery',
   },
-  '/products/dbd-cheats/utilities/': {
-    title: 'Dead by Daylight DMA Setup & Requirements | Utilities',
+  '/products/oncehuman-cheats/utilities/': {
+    title: 'Once Human DMA Setup & Requirements | Utilities',
     description:
-      'Compare Dead by Daylight DMA with a spoofer or appeal tool. DMA needs a second PC and compatible hardware; confirm your setup before checkout.',
-    h1: 'Dead by Daylight Cheat Utilities: Spoofer & Recovery',
+      'Compare Once Human DMA with a spoofer or appeal tool. DMA needs a second PC and compatible hardware; confirm your setup before checkout.',
+    h1: 'Once Human Cheat Utilities: Spoofer & Recovery',
   },
-  '/products/dbd-cheats/details/': {
-    title: 'Dead by Daylight Cheats Pricing | Plans & Delivery',
+  '/products/oncehuman-cheats/details/': {
+    title: 'Once Human Cheats Pricing | Plans & Delivery',
     description:
-      'Compare Dead by Daylight plans, pricing, delivery, and listed features. Check product status before placing an order.',
-    h1: 'Dead by Daylight Cheats Pricing & Checkout',
+      'Compare Once Human plans, pricing, delivery, and listed features. Check product status before placing an order.',
+    h1: 'Once Human Cheats Pricing & Checkout',
     h2: 'Modules included & secure delivery',
   },
   '/features/': {
-    title: 'Dead by Daylight Features | ESP, Aim, and Utilities',
-    description: 'Explore listed Dead by Daylight ESP, aim, radar, stream-proof, and utility features. Open each page for its published options and limits.',
-    h1: 'Dead by Daylight feature guide',
+    title: 'Once Human Features | ESP, Aim, and Utilities',
+    description: 'Explore listed Once Human ESP, aim, radar, stream-proof, and utility features. Open each page for its published options and limits.',
+    h1: 'Once Human feature guide',
     h2: 'Screenshots, listed options, and product details',
   },
   '/blog/': {
-    title: 'Dead by Daylight Cheat Guides | ESP, Aimbot & Setup',
+    title: 'Once Human Cheat Guides | ESP, Aimbot & Setup',
     description:
-      'Expert Dead by Daylight guides—world ESP, triggerbot tuning, loot filters, HWID recovery & patch-day checks for Windows PC. Deep docs, one topic each.',
-    h1: 'Dead by Daylight cheats Guides',
+      'Expert Once Human guides—world ESP, triggerbot tuning, loot filters, HWID recovery & patch-day checks for Windows PC. Deep docs, one topic each.',
+    h1: 'Once Human cheats Guides',
     h2: 'ESP, aim features & patch-day setup',
   },
   '/compare-guides/': {
-    title: 'Dead by Daylight Compare Guides | Browse All Topics',
-    description: 'Browse Dead by Daylight guides by topic, with clear descriptions and direct links for settings, aim, maps, updates, and setup.',
+    title: 'Once Human Compare Guides | Browse All Topics',
+    description: 'Browse Once Human guides by topic, with clear descriptions and direct links for settings, aim, maps, updates, and setup.',
     h1: 'Compare guides and find your next answer',
     h2: 'Browse every guide by topic',
   },
   '/forum/': {
-    title: 'Dead by Daylight Forum | ESP, Aim & Loader Help',
+    title: 'Once Human Forum | ESP, Aim & Loader Help',
     description:
-      'Ask buyers about Dead by Daylight ESP layouts, aim modules, post-patch pauses & spoofer setup. Forum threads link to official guides and live status.',
-    h1: 'Dead by Daylight Forum',
+      'Ask buyers about Once Human ESP layouts, aim modules, post-patch pauses & spoofer setup. Forum threads link to official guides and live status.',
+    h1: 'Once Human Forum',
     h2: 'Gameplay Discussions & Support',
   },
   '/reviews/': {
-    title: 'Dead by Daylight Reviews | Verified Buyer Feedback',
+    title: 'Once Human Reviews | Verified Buyer Feedback',
     description:
-      'Read Dead by Daylight reviews on loader setup, ESP clarity, aim tuning & support after patches. Filter by Lite, Pro, utilities, rating, or date.',
-    h1: 'Dead by Daylight Reviews',
+      'Read Once Human reviews on loader setup, ESP clarity, aim tuning & support after patches. Filter by Lite, Pro, utilities, rating, or date.',
+    h1: 'Once Human Reviews',
     h2: 'Buyer ratings and feedback',
   },
   '/faq/': {
-    title: 'Dead by Daylight Cheats FAQ | Tiers & Ban Risk',
+    title: 'Once Human Cheats FAQ | Tiers & Ban Risk',
     description:
-      'Dead by Daylight cheats FAQ—checkout, Windows specs, HWID vs account bans & when to pause after patches. Read before you pay.',
-    h1: 'Dead by Daylight Cheats FAQ',
+      'Once Human cheats FAQ—checkout, Windows specs, HWID vs account bans & when to pause after patches. Read before you pay.',
+    h1: 'Once Human Cheats FAQ',
     h2: 'Setup, loader & recovery',
   },
   '/terms/': {
-    title: 'Terms of Sale | Dead by Daylight Cheats Store',
+    title: 'Terms of Sale | Once Human Cheats Store',
     description:
-      'Terms for Dead by Daylight cheat licenses—digital delivery, refunds, acceptable use & chargebacks. Review before checkout on cheatsdbd.org.',
-    h1: 'Dead by Daylight Cheats Terms of Sale',
+      'Terms for Once Human cheat licenses—digital delivery, refunds, acceptable use & chargebacks. Review before checkout on cheatsoncehuman.org.',
+    h1: 'Once Human Cheats Terms of Sale',
   },
   '/about/': {
-    title: 'About cheatsdbd.org | Dead by Daylight Store',
+    title: 'About cheatsoncehuman.org | Once Human Store',
     description:
-      'Who runs cheatsdbd.org—Dead by Daylight product guides, loader status policy, support channels & how we write honest compatibility copy.',
-    h1: 'About Buy Dead by Daylight Cheats',
+      'Who runs cheatsoncehuman.org—Once Human product guides, loader status policy, support channels & how we write honest compatibility copy.',
+    h1: 'About Buy Once Human Cheats',
   },
   '/status/': {
-    title: 'Dead by Daylight Cheat Status | Loader & Undetected',
+    title: 'Once Human Cheat Status | Loader & Undetected',
     description:
-      'Check current Dead by Daylight product status, including Online, Updating, or Offline notices. Review compatibility after game updates before use.',
-    h1: 'Dead by Daylight Cheats Loader Status',
+      'Check current Once Human product status, including Online, Updating, or Offline notices. Review compatibility after game updates before use.',
+    h1: 'Once Human Cheats Loader Status',
   },
   '/support/': {
-    title: 'Dead by Daylight Support | Loader & Checkout Help',
+    title: 'Once Human Support | Loader & Checkout Help',
     description:
-      'Get help with Dead by Daylight orders, loader access, and setup errors. Include your order ID, game version, and exact error text.',
-    h1: 'Dead by Daylight Cheats Support',
+      'Get help with Once Human orders, loader access, and setup errors. Include your order ID, game version, and exact error text.',
+    h1: 'Once Human Cheats Support',
     h2: 'Loader, checkout & setup help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | cheatsdbd.org',
+    title: 'Privacy Policy | cheatsoncehuman.org',
     description:
-      'Privacy policy for cheatsdbd.org—analytics, support tickets & checkout partner data. See what we collect and how to request deletion.',
+      'Privacy policy for cheatsoncehuman.org—analytics, support tickets & checkout partner data. See what we collect and how to request deletion.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | Dead by Daylight Cheats',
+    title: 'Page Not Found | Once Human Cheats',
     description:
-      'That Dead by Daylight URL is missing. Return home for cheats & ESP, open guides, check loader status, or contact support for checkout help.',
+      'That Once Human URL is missing. Return home for cheats & ESP, open guides, check loader status, or contact support for checkout help.',
     h1: 'Page not found',
   },
 };

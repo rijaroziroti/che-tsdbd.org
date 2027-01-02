@@ -81,7 +81,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Distance labels',
-        desc: 'Use listed distance labels to read player spacing during a trial.',
+        desc: 'Use listed distance labels to read player spacing during a session.',
       },
       {
         title: 'Display controls',
@@ -133,7 +133,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Update status',
-        desc: 'Check the status page after Dead by Daylight updates before using the loader.',
+        desc: 'Check the status page after Once Human updates before using the loader.',
       },
     ],
   },
@@ -153,7 +153,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Alt-Tab Stability',
-        desc: 'Switch between Dead by Daylight, Discord, Steam, and the loader cleanly.',
+        desc: 'Switch between Once Human, Discord, Steam, and the loader cleanly.',
       },
       {
         title: 'Clean HUD Setup',

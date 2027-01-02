@@ -16,6 +16,7 @@ import {
 } from '../config/seo';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { SITE_LOGO } from '../config/site';
 import JsonLd from '../components/JsonLd.astro';
 import SocialShareLinks from '../components/SocialShareLinks.astro';
 import responsiveDocumentCss from '../styles/responsive-document.css?raw';
@@ -41,7 +42,7 @@ const {
   title = t.site.title,
   description = t.site.description,
   ogImage = DEFAULT_OG_IMAGE,
-  ogImageAlt = 'Dead by Daylight site logo',
+  ogImageAlt = 'Once Human site logo',
   ogImageWidth = DEFAULT_OG_IMAGE_WIDTH,
   ogImageHeight = DEFAULT_OG_IMAGE_HEIGHT,
   ogType = 'website',
@@ -120,8 +121,8 @@ const robotsContent = noindex
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="text/plain" title="LLM site map" href="/llms.txt" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="icon" type="image/webp" href="/images/dead-by-daylight-logo.webp" />
-    <link rel="apple-touch-icon" href="/images/dead-by-daylight-logo.webp" />
+    <link rel="icon" type="image/webp" href={SITE_LOGO} />
+    <link rel="apple-touch-icon" href={SITE_LOGO} />
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

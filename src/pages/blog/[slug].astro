@@ -75,10 +75,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:buydbdcheats\.net|www\.buydbdcheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?buydbdcheats\.net/, '');
+    .replace(/(https:\/\/(?:buyoncehumancheats\.net|www\.buyoncehumancheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?buyoncehumancheats\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://cheatsdbd.org${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://cheatsoncehuman.org${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -152,7 +152,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `Dead by Daylight tactical gameplay image for ${post.title}`}
+              alt={post.imageAlt ?? `Once Human tactical gameplay image for ${post.title}`}
               width={960}
               height={540}
               loading="eager"
@@ -161,7 +161,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `Dead by Daylight cheats gameplay screenshot for ${post.title}. Explore Dead by Daylight products at cheatsdbd.org.`}
+              {post.imageAlt ?? `Once Human cheats gameplay screenshot for ${post.title}. Explore Once Human products at cheatsoncehuman.org.`}
             </figcaption>
           </figure>
 
@@ -247,7 +247,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('dbd')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('oncehuman')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

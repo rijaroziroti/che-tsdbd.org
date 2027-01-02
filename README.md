@@ -1,10 +1,10 @@
-﻿# cheatsdbd.org - Dead by Daylight Cheats
+# cheatsoncehuman.org - Once Human Cheats
 
-Repository: `che-tsdbd.org`
+Repository: `cheatsoncehuman.org`
 
-Storefront for Dead by Daylight on Windows PC: product information, guides, reviews, and availability updates.
+Storefront for Once Human on Windows PC: product information, guides, reviews, and availability updates.
 
-- **Domain:** [cheatsdbd.org](https://cheatsdbd.org)
+- **Domain:** [cheatsoncehuman.org](https://cheatsoncehuman.org)
 - **Local dev:** `npm install` then `npm run dev` at [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` creates static output in `dist/`
 - **QA:** `npm run qa:full` runs the build and SEO/indexing checks
